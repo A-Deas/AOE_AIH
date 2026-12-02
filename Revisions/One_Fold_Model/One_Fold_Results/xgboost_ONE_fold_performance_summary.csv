@@ -1,0 +1,9 @@
+Metric,Mean,SD,Mean +/- SD
+Accuracy,0.9514,,0.9514 +/- nan
+Balanced accuracy,0.7046,,0.7046 +/- nan
+Precision,0.1237,,0.1237 +/- nan
+Recall,0.4512,,0.4512 +/- nan
+F1,0.1941,,0.1941 +/- nan
+F-Beta,0.295,,0.2950 +/- nan
+AUC_ROC,0.8725,,0.8725 +/- nan
+AUC_PR,0.1628,,0.1628 +/- nan

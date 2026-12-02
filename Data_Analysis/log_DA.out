@@ -1,0 +1,4821 @@
+Job started on Sat Nov  7 05:52:57 AM EST 2026
+
+Loading data from DuckDB...
+Loaded 1,676,981 patients.
+Feature matrix: 1,676,981 rows x 56 columns
+
+----------------- Fold 1/9 -----------------
+
+t1 = 0.01, t2 = 0.01, t3 = 0.02, t4 = 0.03, t5 = 0.04, t6 = 0.05, t7 = 0.08, t8 = 0.15, t9 = 0.33, t10 = 0.51, t11 = 0.79
+
+Risk-level summary (on the test set):
+Level 1: total_patients = 2,891 | num_pos = 12 | pct_pos = 0.004151 | avg_pred_prob = 0.006
+Level 2: total_patients = 3,129 | num_pos = 27 | pct_pos = 0.008629 | avg_pred_prob = 0.011
+Level 3: total_patients = 3,170 | num_pos = 41 | pct_pos = 0.012934 | avg_pred_prob = 0.016
+Level 4: total_patients = 3,022 | num_pos = 60 | pct_pos = 0.019854 | avg_pred_prob = 0.023
+Level 5: total_patients = 3,088 | num_pos = 93 | pct_pos = 0.030117 | avg_pred_prob = 0.032
+Level 6: total_patients = 3,105 | num_pos = 149 | pct_pos = 0.047987 | avg_pred_prob = 0.044
+Level 7: total_patients = 3,111 | num_pos = 201 | pct_pos = 0.064609 | avg_pred_prob = 0.065
+Level 8: total_patients = 3,121 | num_pos = 365 | pct_pos = 0.116950 | avg_pred_prob = 0.109
+Level 9: total_patients = 3,184 | num_pos = 741 | pct_pos = 0.232726 | avg_pred_prob = 0.224
+Level 10: total_patients = 1,518 | num_pos = 587 | pct_pos = 0.386693 | avg_pred_prob = 0.409
+Level 11: total_patients = 1,224 | num_pos = 735 | pct_pos = 0.600490 | avg_pred_prob = 0.630
+Level 12: total_patients = 291 | num_pos = 256 | pct_pos = 0.879725 | avg_pred_prob = 0.866
+
+Running data analysis on the risk levels for all...
+Data analysis complete.
+
+Running data analysis on the risk levels for pos...
+Data analysis complete.
+
+Running data analysis on the risk levels for neg...
+Data analysis complete.
+
+----------------- Fold 2/9 -----------------
+
+t1 = 0.01, t2 = 0.01, t3 = 0.02, t4 = 0.03, t5 = 0.04, t6 = 0.05, t7 = 0.08, t8 = 0.15, t9 = 0.32, t10 = 0.51, t11 = 0.78
+
+Risk-level summary (on the test set):
+Level 1: total_patients = 2,854 | num_pos = 8 | pct_pos = 0.002803 | avg_pred_prob = 0.007
+Level 2: total_patients = 3,175 | num_pos = 25 | pct_pos = 0.007874 | avg_pred_prob = 0.012
+Level 3: total_patients = 3,231 | num_pos = 41 | pct_pos = 0.012690 | avg_pred_prob = 0.017
+Level 4: total_patients = 3,132 | num_pos = 66 | pct_pos = 0.021073 | avg_pred_prob = 0.023
+Level 5: total_patients = 3,101 | num_pos = 86 | pct_pos = 0.027733 | avg_pred_prob = 0.032
+Level 6: total_patients = 3,064 | num_pos = 138 | pct_pos = 0.045039 | avg_pred_prob = 0.044
+Level 7: total_patients = 3,250 | num_pos = 248 | pct_pos = 0.076308 | avg_pred_prob = 0.065
+Level 8: total_patients = 3,083 | num_pos = 347 | pct_pos = 0.112553 | avg_pred_prob = 0.110
+Level 9: total_patients = 2,933 | num_pos = 704 | pct_pos = 0.240027 | avg_pred_prob = 0.218
+Level 10: total_patients = 1,447 | num_pos = 578 | pct_pos = 0.399447 | avg_pred_prob = 0.404
+Level 11: total_patients = 1,259 | num_pos = 742 | pct_pos = 0.589357 | avg_pred_prob = 0.624
+Level 12: total_patients = 325 | num_pos = 284 | pct_pos = 0.873846 | avg_pred_prob = 0.863
+
+Running data analysis on the risk levels for all...
+Data analysis complete.
+
+Running data analysis on the risk levels for pos...
+Data analysis complete.
+
+Running data analysis on the risk levels for neg...
+Data analysis complete.
+
+----------------- Fold 3/9 -----------------
+
+t1 = 0.01, t2 = 0.01, t3 = 0.02, t4 = 0.03, t5 = 0.04, t6 = 0.05, t7 = 0.08, t8 = 0.14, t9 = 0.31, t10 = 0.49, t11 = 0.78
+
+Risk-level summary (on the test set):
+Level 1: total_patients = 2,998 | num_pos = 14 | pct_pos = 0.004670 | avg_pred_prob = 0.007
+Level 2: total_patients = 3,121 | num_pos = 27 | pct_pos = 0.008651 | avg_pred_prob = 0.012
+Level 3: total_patients = 3,128 | num_pos = 36 | pct_pos = 0.011509 | avg_pred_prob = 0.017
+Level 4: total_patients = 3,187 | num_pos = 55 | pct_pos = 0.017258 | avg_pred_prob = 0.024
+Level 5: total_patients = 3,280 | num_pos = 87 | pct_pos = 0.026524 | avg_pred_prob = 0.032
+Level 6: total_patients = 3,085 | num_pos = 138 | pct_pos = 0.044733 | avg_pred_prob = 0.045
+Level 7: total_patients = 2,949 | num_pos = 203 | pct_pos = 0.068837 | avg_pred_prob = 0.066
+Level 8: total_patients = 2,937 | num_pos = 355 | pct_pos = 0.120872 | avg_pred_prob = 0.109
+Level 9: total_patients = 3,088 | num_pos = 694 | pct_pos = 0.224741 | avg_pred_prob = 0.215
+Level 10: total_patients = 1,472 | num_pos = 573 | pct_pos = 0.389266 | avg_pred_prob = 0.393
+Level 11: total_patients = 1,293 | num_pos = 811 | pct_pos = 0.627223 | avg_pred_prob = 0.617
+Level 12: total_patients = 316 | num_pos = 274 | pct_pos = 0.867089 | avg_pred_prob = 0.849
+
+Running data analysis on the risk levels for all...
+Data analysis complete.
+
+Running data analysis on the risk levels for pos...
+Data analysis complete.
+
+Running data analysis on the risk levels for neg...
+Data analysis complete.
+
+----------------- Fold 4/9 -----------------
+
+t1 = 0.01, t2 = 0.01, t3 = 0.02, t4 = 0.03, t5 = 0.04, t6 = 0.05, t7 = 0.08, t8 = 0.15, t9 = 0.32, t10 = 0.51, t11 = 0.80
+
+Risk-level summary (on the test set):
+Level 1: total_patients = 3,006 | num_pos = 17 | pct_pos = 0.005655 | avg_pred_prob = 0.006
+Level 2: total_patients = 3,185 | num_pos = 26 | pct_pos = 0.008163 | avg_pred_prob = 0.012
+Level 3: total_patients = 3,096 | num_pos = 34 | pct_pos = 0.010982 | avg_pred_prob = 0.017
+Level 4: total_patients = 3,097 | num_pos = 58 | pct_pos = 0.018728 | avg_pred_prob = 0.023
+Level 5: total_patients = 3,166 | num_pos = 101 | pct_pos = 0.031901 | avg_pred_prob = 0.032
+Level 6: total_patients = 3,063 | num_pos = 143 | pct_pos = 0.046686 | avg_pred_prob = 0.045
+Level 7: total_patients = 3,049 | num_pos = 196 | pct_pos = 0.064283 | avg_pred_prob = 0.066
+Level 8: total_patients = 3,028 | num_pos = 370 | pct_pos = 0.122193 | avg_pred_prob = 0.110
+Level 9: total_patients = 3,131 | num_pos = 733 | pct_pos = 0.234111 | avg_pred_prob = 0.219
+Level 10: total_patients = 1,591 | num_pos = 614 | pct_pos = 0.385921 | avg_pred_prob = 0.408
+Level 11: total_patients = 1,203 | num_pos = 758 | pct_pos = 0.630091 | avg_pred_prob = 0.640
+Level 12: total_patients = 239 | num_pos = 217 | pct_pos = 0.907950 | avg_pred_prob = 0.874
+
+Running data analysis on the risk levels for all...
+Data analysis complete.
+
+Running data analysis on the risk levels for pos...
+Data analysis complete.
+
+Running data analysis on the risk levels for neg...
+Data analysis complete.
+
+----------------- Fold 5/9 -----------------
+
+t1 = 0.01, t2 = 0.01, t3 = 0.02, t4 = 0.03, t5 = 0.04, t6 = 0.05, t7 = 0.08, t8 = 0.15, t9 = 0.32, t10 = 0.51, t11 = 0.79
+
+Risk-level summary (on the test set):
+Level 1: total_patients = 2,941 | num_pos = 11 | pct_pos = 0.003740 | avg_pred_prob = 0.007
+Level 2: total_patients = 3,118 | num_pos = 23 | pct_pos = 0.007377 | avg_pred_prob = 0.012
+Level 3: total_patients = 3,150 | num_pos = 36 | pct_pos = 0.011429 | avg_pred_prob = 0.017
+Level 4: total_patients = 3,228 | num_pos = 65 | pct_pos = 0.020136 | avg_pred_prob = 0.023
+Level 5: total_patients = 3,221 | num_pos = 104 | pct_pos = 0.032288 | avg_pred_prob = 0.032
+Level 6: total_patients = 3,050 | num_pos = 147 | pct_pos = 0.048197 | avg_pred_prob = 0.044
+Level 7: total_patients = 3,077 | num_pos = 195 | pct_pos = 0.063373 | avg_pred_prob = 0.065
+Level 8: total_patients = 3,001 | num_pos = 361 | pct_pos = 0.120293 | avg_pred_prob = 0.109
+Level 9: total_patients = 2,998 | num_pos = 677 | pct_pos = 0.225817 | avg_pred_prob = 0.220
+Level 10: total_patients = 1,556 | num_pos = 634 | pct_pos = 0.407455 | avg_pred_prob = 0.409
+Level 11: total_patients = 1,245 | num_pos = 778 | pct_pos = 0.624900 | avg_pred_prob = 0.635
+Level 12: total_patients = 269 | num_pos = 236 | pct_pos = 0.877323 | avg_pred_prob = 0.877
+
+Running data analysis on the risk levels for all...
+Data analysis complete.
+
+Running data analysis on the risk levels for pos...
+Data analysis complete.
+
+Running data analysis on the risk levels for neg...
+Data analysis complete.
+
+----------------- Fold 6/9 -----------------
+
+t1 = 0.01, t2 = 0.01, t3 = 0.02, t4 = 0.03, t5 = 0.04, t6 = 0.05, t7 = 0.08, t8 = 0.14, t9 = 0.32, t10 = 0.52, t11 = 0.78
+
+Risk-level summary (on the test set):
+Level 1: total_patients = 2,929 | num_pos = 15 | pct_pos = 0.005121 | avg_pred_prob = 0.007
+Level 2: total_patients = 2,937 | num_pos = 24 | pct_pos = 0.008172 | avg_pred_prob = 0.011
+Level 3: total_patients = 3,253 | num_pos = 51 | pct_pos = 0.015678 | avg_pred_prob = 0.017
+Level 4: total_patients = 3,170 | num_pos = 64 | pct_pos = 0.020189 | avg_pred_prob = 0.023
+Level 5: total_patients = 3,172 | num_pos = 77 | pct_pos = 0.024275 | avg_pred_prob = 0.032
+Level 6: total_patients = 3,075 | num_pos = 122 | pct_pos = 0.039675 | avg_pred_prob = 0.044
+Level 7: total_patients = 3,108 | num_pos = 204 | pct_pos = 0.065637 | avg_pred_prob = 0.065
+Level 8: total_patients = 3,065 | num_pos = 361 | pct_pos = 0.117781 | avg_pred_prob = 0.106
+Level 9: total_patients = 3,179 | num_pos = 737 | pct_pos = 0.231834 | avg_pred_prob = 0.217
+Level 10: total_patients = 1,561 | num_pos = 668 | pct_pos = 0.427931 | avg_pred_prob = 0.409
+Level 11: total_patients = 1,095 | num_pos = 681 | pct_pos = 0.621918 | avg_pred_prob = 0.636
+Level 12: total_patients = 310 | num_pos = 263 | pct_pos = 0.848387 | avg_pred_prob = 0.861
+
+Running data analysis on the risk levels for all...
+Data analysis complete.
+
+Running data analysis on the risk levels for pos...
+Data analysis complete.
+
+Running data analysis on the risk levels for neg...
+Data analysis complete.
+
+----------------- Fold 7/9 -----------------
+
+t1 = 0.01, t2 = 0.01, t3 = 0.02, t4 = 0.03, t5 = 0.04, t6 = 0.05, t7 = 0.08, t8 = 0.15, t9 = 0.32, t10 = 0.50, t11 = 0.78
+
+Risk-level summary (on the test set):
+Level 1: total_patients = 2,996 | num_pos = 13 | pct_pos = 0.004339 | avg_pred_prob = 0.007
+Level 2: total_patients = 3,049 | num_pos = 28 | pct_pos = 0.009183 | avg_pred_prob = 0.012
+Level 3: total_patients = 3,246 | num_pos = 43 | pct_pos = 0.013247 | avg_pred_prob = 0.017
+Level 4: total_patients = 3,198 | num_pos = 57 | pct_pos = 0.017824 | avg_pred_prob = 0.023
+Level 5: total_patients = 3,103 | num_pos = 84 | pct_pos = 0.027071 | avg_pred_prob = 0.032
+Level 6: total_patients = 3,134 | num_pos = 116 | pct_pos = 0.037013 | avg_pred_prob = 0.044
+Level 7: total_patients = 3,100 | num_pos = 229 | pct_pos = 0.073871 | avg_pred_prob = 0.065
+Level 8: total_patients = 3,084 | num_pos = 380 | pct_pos = 0.123217 | avg_pred_prob = 0.109
+Level 9: total_patients = 3,006 | num_pos = 717 | pct_pos = 0.238523 | avg_pred_prob = 0.220
+Level 10: total_patients = 1,443 | num_pos = 587 | pct_pos = 0.406791 | avg_pred_prob = 0.405
+Level 11: total_patients = 1,173 | num_pos = 724 | pct_pos = 0.617221 | avg_pred_prob = 0.625
+Level 12: total_patients = 322 | num_pos = 289 | pct_pos = 0.897516 | avg_pred_prob = 0.861
+
+Running data analysis on the risk levels for all...
+Data analysis complete.
+
+Running data analysis on the risk levels for pos...
+Data analysis complete.
+
+Running data analysis on the risk levels for neg...
+Data analysis complete.
+
+----------------- Fold 8/9 -----------------
+
+t1 = 0.01, t2 = 0.01, t3 = 0.02, t4 = 0.03, t5 = 0.04, t6 = 0.05, t7 = 0.08, t8 = 0.14, t9 = 0.31, t10 = 0.50, t11 = 0.78
+
+Risk-level summary (on the test set):
+Level 1: total_patients = 2,880 | num_pos = 11 | pct_pos = 0.003819 | avg_pred_prob = 0.007
+Level 2: total_patients = 3,041 | num_pos = 22 | pct_pos = 0.007234 | avg_pred_prob = 0.012
+Level 3: total_patients = 3,254 | num_pos = 50 | pct_pos = 0.015366 | avg_pred_prob = 0.017
+Level 4: total_patients = 3,117 | num_pos = 54 | pct_pos = 0.017324 | avg_pred_prob = 0.023
+Level 5: total_patients = 3,096 | num_pos = 83 | pct_pos = 0.026809 | avg_pred_prob = 0.031
+Level 6: total_patients = 3,065 | num_pos = 142 | pct_pos = 0.046330 | avg_pred_prob = 0.044
+Level 7: total_patients = 3,131 | num_pos = 222 | pct_pos = 0.070904 | avg_pred_prob = 0.064
+Level 8: total_patients = 3,044 | num_pos = 359 | pct_pos = 0.117937 | avg_pred_prob = 0.106
+Level 9: total_patients = 2,995 | num_pos = 660 | pct_pos = 0.220367 | avg_pred_prob = 0.210
+Level 10: total_patients = 1,659 | num_pos = 647 | pct_pos = 0.389994 | avg_pred_prob = 0.393
+Level 11: total_patients = 1,231 | num_pos = 730 | pct_pos = 0.593014 | avg_pred_prob = 0.620
+Level 12: total_patients = 341 | num_pos = 287 | pct_pos = 0.841642 | avg_pred_prob = 0.860
+
+Running data analysis on the risk levels for all...
+Data analysis complete.
+
+Running data analysis on the risk levels for pos...
+Data analysis complete.
+
+Running data analysis on the risk levels for neg...
+Data analysis complete.
+
+----------------- Fold 9/9 -----------------
+
+t1 = 0.01, t2 = 0.01, t3 = 0.02, t4 = 0.03, t5 = 0.04, t6 = 0.05, t7 = 0.08, t8 = 0.14, t9 = 0.32, t10 = 0.51, t11 = 0.80
+
+Risk-level summary (on the test set):
+Level 1: total_patients = 2,927 | num_pos = 15 | pct_pos = 0.005125 | avg_pred_prob = 0.006
+Level 2: total_patients = 3,197 | num_pos = 17 | pct_pos = 0.005317 | avg_pred_prob = 0.011
+Level 3: total_patients = 3,190 | num_pos = 40 | pct_pos = 0.012539 | avg_pred_prob = 0.017
+Level 4: total_patients = 3,019 | num_pos = 60 | pct_pos = 0.019874 | avg_pred_prob = 0.023
+Level 5: total_patients = 3,112 | num_pos = 95 | pct_pos = 0.030527 | avg_pred_prob = 0.032
+Level 6: total_patients = 3,050 | num_pos = 139 | pct_pos = 0.045574 | avg_pred_prob = 0.044
+Level 7: total_patients = 3,087 | num_pos = 234 | pct_pos = 0.075802 | avg_pred_prob = 0.065
+Level 8: total_patients = 3,172 | num_pos = 369 | pct_pos = 0.116330 | avg_pred_prob = 0.107
+Level 9: total_patients = 3,095 | num_pos = 692 | pct_pos = 0.223586 | avg_pred_prob = 0.215
+Level 10: total_patients = 1,491 | num_pos = 605 | pct_pos = 0.405768 | avg_pred_prob = 0.403
+Level 11: total_patients = 1,260 | num_pos = 776 | pct_pos = 0.615873 | avg_pred_prob = 0.629
+Level 12: total_patients = 254 | num_pos = 225 | pct_pos = 0.885827 | avg_pred_prob = 0.879
+
+Running data analysis on the risk levels for all...
+Data analysis complete.
+
+Running data analysis on the risk levels for pos...
+Data analysis complete.
+
+Running data analysis on the risk levels for neg...
+Data analysis complete.
+
+------------------------------------------------------------------------------------------
+-------------------- Level 1 | ALL
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  74.639000
+5    TotalDaysSupply_Max  18.431999
+4   TotalDaysSupply_Mean  15.563000
+1              NumVisits  15.074000
+3    TotalDaysSupply_Min  12.726000
+8                MME_Max   7.549000
+7               MME_Mean   7.367000
+6                MME_Min   7.175000
+2             TotalNumRx   1.624000
+11          NumFills_Max   1.254000
+10         NumFills_Mean   1.172000
+9           NumFills_Min   1.093000
+20        NumRx_Tramadol   0.773000
+17     NumRx_Hydrocodone   0.430000
+12       NumRx_Oxycodone   0.289000
+21         NumRx_Codeine   0.122000
+22   NumRx_Hydromorphone   0.007000
+18        NumRx_Morphine   0.002000
+23   NumRx_Buprenorphine   0.001000
+14      NumRx_Meperidine   0.001000
+13        NumRx_Fentanyl   0.000000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+19      NumRx_Tapentadol   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+12          Diabetes_Ever          0.532
+17   ChronicBackPain_Ever          0.519
+16         Arthritis_Ever          0.455
+11           Obesity_Ever          0.455
+9               PTSD_Ever          0.144
+5         Depression_Ever          0.137
+13              COPD_Ever          0.124
+15      HeartFailure_Ever          0.112
+6            Anxiety_Ever          0.104
+14            Asthma_Ever          0.087
+18           PainNEC_Ever          0.050
+19    MyofascialPain_Ever          0.040
+21  FamilyDisruption_Ever          0.036
+22        TobaccoUse_Ever          0.014
+10              ADHD_Ever          0.008
+0         AlcoholUse_Ever          0.002
+8      Schizophrenia_Ever          0.002
+20    EatingDisorder_Ever          0.002
+7    BipolarDisorder_Ever          0.001
+24               HIV_Ever          0.001
+4    HallucinogenUse_Ever          0.000
+1        CannabisUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+3       StimulantUse_Ever          0.000
+23              HepC_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.333
+Tramadol                0.320
+Oxycodone               0.236
+Codeine                 0.106
+Hydromorphone           0.004
+Morphine                0.001
+Buprenorphine           0.001
+Meperidine              0.000
+Fentanyl                0.000
+Levorphanol             0.000
+Methadone               0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.876
+HISPANIC OR LATINO               0.079
+DECLINED TO ANSWER               0.025
+UNKNOWN BY PATIENT               0.021
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.867
+DIVORCED                0.058
+WIDOWED                 0.034
+NEVER MARRIED           0.031
+UNKNOWN                 0.006
+SEPARATED               0.002
+*Missing*               0.001
+SINGLE                  0.000
+WIDOW/WIDOWER           0.000
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.971
+Yes, Screened reports MST                  0.026
+Screened Declines to answer                0.003
+Unknown, not screened                      0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.866
+FEMALE             0.134
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.753
+BLACK OR AFRICAN AMERICAN                           0.154
+DECLINED TO ANSWER                                  0.044
+ASIAN                                               0.015
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.014
+UNKNOWN BY PATIENT                                  0.012
+AMERICAN INDIAN OR ALASKA NATIVE                    0.006
+WHITE NOT OF HISP ORIG                              0.002
+
+------------------------------------------------------------------------------------------
+-------------------- Level 2 | ALL
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  68.862999
+5    TotalDaysSupply_Max  22.490999
+4   TotalDaysSupply_Mean  17.840000
+1              NumVisits  17.827000
+3    TotalDaysSupply_Min  13.308000
+8                MME_Max   7.677000
+7               MME_Mean   7.401000
+6                MME_Min   7.099000
+2             TotalNumRx   2.136000
+11          NumFills_Max   1.343000
+10         NumFills_Mean   1.215000
+9           NumFills_Min   1.097000
+20        NumRx_Tramadol   1.034000
+17     NumRx_Hydrocodone   0.580000
+12       NumRx_Oxycodone   0.339000
+21         NumRx_Codeine   0.162000
+22   NumRx_Hydromorphone   0.011000
+18        NumRx_Morphine   0.005000
+23   NumRx_Buprenorphine   0.004000
+14      NumRx_Meperidine   0.001000
+13        NumRx_Fentanyl   0.000000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+19      NumRx_Tapentadol   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.581
+12          Diabetes_Ever          0.458
+16         Arthritis_Ever          0.406
+11           Obesity_Ever          0.400
+5         Depression_Ever          0.258
+9               PTSD_Ever          0.226
+6            Anxiety_Ever          0.173
+18           PainNEC_Ever          0.161
+13              COPD_Ever          0.133
+15      HeartFailure_Ever          0.102
+14            Asthma_Ever          0.089
+19    MyofascialPain_Ever          0.052
+21  FamilyDisruption_Ever          0.045
+22        TobaccoUse_Ever          0.038
+10              ADHD_Ever          0.016
+0         AlcoholUse_Ever          0.011
+8      Schizophrenia_Ever          0.005
+7    BipolarDisorder_Ever          0.004
+20    EatingDisorder_Ever          0.003
+24               HIV_Ever          0.003
+1        CannabisUse_Ever          0.001
+3       StimulantUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+23              HepC_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.331
+Tramadol                0.308
+Oxycodone               0.246
+Codeine                 0.105
+Hydromorphone           0.006
+Morphine                0.003
+Buprenorphine           0.002
+Meperidine              0.000
+Fentanyl                0.000
+Levorphanol             0.000
+Methadone               0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.869
+HISPANIC OR LATINO               0.086
+DECLINED TO ANSWER               0.027
+UNKNOWN BY PATIENT               0.018
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.715
+DIVORCED                0.146
+NEVER MARRIED           0.066
+WIDOWED                 0.053
+SEPARATED               0.010
+UNKNOWN                 0.007
+WIDOW/WIDOWER           0.001
+*Missing*               0.001
+SINGLE                  0.001
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.940
+Yes, Screened reports MST                  0.054
+Screened Declines to answer                0.006
+Unknown, not screened                      0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.849
+FEMALE             0.151
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.695
+BLACK OR AFRICAN AMERICAN                           0.206
+DECLINED TO ANSWER                                  0.049
+ASIAN                                               0.015
+UNKNOWN BY PATIENT                                  0.013
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.013
+AMERICAN INDIAN OR ALASKA NATIVE                    0.007
+WHITE NOT OF HISP ORIG                              0.003
+
+------------------------------------------------------------------------------------------
+-------------------- Level 3 | ALL
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  65.755997
+5    TotalDaysSupply_Max  24.839001
+4   TotalDaysSupply_Mean  19.032000
+1              NumVisits  18.832001
+3    TotalDaysSupply_Min  13.712000
+8                MME_Max   7.808000
+7               MME_Mean   7.459000
+6                MME_Min   7.067000
+2             TotalNumRx   2.713000
+11          NumFills_Max   1.390000
+10         NumFills_Mean   1.232000
+20        NumRx_Tramadol   1.199000
+9           NumFills_Min   1.101000
+17     NumRx_Hydrocodone   0.916000
+12       NumRx_Oxycodone   0.373000
+21         NumRx_Codeine   0.193000
+22   NumRx_Hydromorphone   0.013000
+23   NumRx_Buprenorphine   0.009000
+18        NumRx_Morphine   0.008000
+14      NumRx_Meperidine   0.001000
+13        NumRx_Fentanyl   0.000000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+19      NumRx_Tapentadol   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.622
+12          Diabetes_Ever          0.403
+11           Obesity_Ever          0.360
+16         Arthritis_Ever          0.345
+5         Depression_Ever          0.312
+9               PTSD_Ever          0.264
+18           PainNEC_Ever          0.232
+6            Anxiety_Ever          0.210
+13              COPD_Ever          0.136
+15      HeartFailure_Ever          0.099
+14            Asthma_Ever          0.080
+22        TobaccoUse_Ever          0.062
+19    MyofascialPain_Ever          0.058
+21  FamilyDisruption_Ever          0.050
+10              ADHD_Ever          0.022
+0         AlcoholUse_Ever          0.022
+7    BipolarDisorder_Ever          0.011
+8      Schizophrenia_Ever          0.006
+24               HIV_Ever          0.004
+1        CannabisUse_Ever          0.004
+20    EatingDisorder_Ever          0.003
+3       StimulantUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+23              HepC_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.337
+Tramadol                0.306
+Oxycodone               0.244
+Codeine                 0.099
+Hydromorphone           0.006
+Morphine                0.004
+Buprenorphine           0.003
+Meperidine              0.000
+Fentanyl                0.000
+Methadone               0.000
+Levorphanol             0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.864
+HISPANIC OR LATINO               0.088
+DECLINED TO ANSWER               0.030
+UNKNOWN BY PATIENT               0.018
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.639
+DIVORCED                0.190
+NEVER MARRIED           0.097
+WIDOWED                 0.043
+SEPARATED               0.020
+UNKNOWN                 0.006
+WIDOW/WIDOWER           0.002
+*Missing*               0.002
+SINGLE                  0.001
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.922
+Yes, Screened reports MST                  0.070
+Screened Declines to answer                0.007
+Unknown, not screened                      0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.849
+FEMALE             0.151
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.680
+BLACK OR AFRICAN AMERICAN                           0.219
+DECLINED TO ANSWER                                  0.053
+UNKNOWN BY PATIENT                                  0.014
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.012
+ASIAN                                               0.011
+AMERICAN INDIAN OR ALASKA NATIVE                    0.009
+WHITE NOT OF HISP ORIG                              0.003
+
+------------------------------------------------------------------------------------------
+-------------------- Level 4 | ALL
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  64.139999
+5    TotalDaysSupply_Max  26.947001
+1              NumVisits  20.462000
+4   TotalDaysSupply_Mean  20.101999
+3    TotalDaysSupply_Min  13.942000
+8                MME_Max   7.902000
+7               MME_Mean   7.470000
+6                MME_Min   6.999000
+2             TotalNumRx   3.747000
+17     NumRx_Hydrocodone   1.761000
+11          NumFills_Max   1.431000
+20        NumRx_Tramadol   1.273000
+10         NumFills_Mean   1.246000
+9           NumFills_Min   1.101000
+12       NumRx_Oxycodone   0.430000
+21         NumRx_Codeine   0.241000
+22   NumRx_Hydromorphone   0.017000
+23   NumRx_Buprenorphine   0.011000
+18        NumRx_Morphine   0.011000
+14      NumRx_Meperidine   0.002000
+13        NumRx_Fentanyl   0.000000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+19      NumRx_Tapentadol   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.634
+5         Depression_Ever          0.377
+12          Diabetes_Ever          0.371
+16         Arthritis_Ever          0.329
+11           Obesity_Ever          0.309
+9               PTSD_Ever          0.300
+18           PainNEC_Ever          0.294
+6            Anxiety_Ever          0.245
+13              COPD_Ever          0.149
+15      HeartFailure_Ever          0.097
+22        TobaccoUse_Ever          0.093
+14            Asthma_Ever          0.078
+19    MyofascialPain_Ever          0.063
+21  FamilyDisruption_Ever          0.056
+0         AlcoholUse_Ever          0.044
+10              ADHD_Ever          0.026
+7    BipolarDisorder_Ever          0.018
+1        CannabisUse_Ever          0.009
+8      Schizophrenia_Ever          0.007
+24               HIV_Ever          0.006
+20    EatingDisorder_Ever          0.004
+23              HepC_Ever          0.001
+3       StimulantUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.352
+Tramadol                0.289
+Oxycodone               0.248
+Codeine                 0.094
+Hydromorphone           0.008
+Morphine                0.005
+Buprenorphine           0.003
+Meperidine              0.000
+Fentanyl                0.000
+Methadone               0.000
+Levorphanol             0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.870
+HISPANIC OR LATINO               0.086
+DECLINED TO ANSWER               0.028
+UNKNOWN BY PATIENT               0.016
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.563
+DIVORCED                0.234
+NEVER MARRIED           0.122
+WIDOWED                 0.041
+SEPARATED               0.028
+UNKNOWN                 0.007
+WIDOW/WIDOWER           0.002
+*Missing*               0.002
+SINGLE                  0.001
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.907
+Yes, Screened reports MST                  0.085
+Screened Declines to answer                0.007
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.854
+FEMALE             0.146
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.691
+BLACK OR AFRICAN AMERICAN                           0.212
+DECLINED TO ANSWER                                  0.050
+UNKNOWN BY PATIENT                                  0.013
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.012
+ASIAN                                               0.009
+AMERICAN INDIAN OR ALASKA NATIVE                    0.009
+WHITE NOT OF HISP ORIG                              0.004
+
+------------------------------------------------------------------------------------------
+-------------------- Level 5 | ALL
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  63.110001
+5    TotalDaysSupply_Max  27.535000
+1              NumVisits  21.846001
+4   TotalDaysSupply_Mean  20.002001
+3    TotalDaysSupply_Min  13.522000
+8                MME_Max   8.008000
+7               MME_Mean   7.478000
+6                MME_Min   6.915000
+2             TotalNumRx   5.094000
+17     NumRx_Hydrocodone   2.983000
+11          NumFills_Max   1.427000
+20        NumRx_Tramadol   1.241000
+10         NumFills_Mean   1.227000
+9           NumFills_Min   1.086000
+12       NumRx_Oxycodone   0.516000
+21         NumRx_Codeine   0.291000
+23   NumRx_Buprenorphine   0.022000
+22   NumRx_Hydromorphone   0.020000
+18        NumRx_Morphine   0.017000
+24       NumRx_Methadone   0.002000
+14      NumRx_Meperidine   0.002000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+13        NumRx_Fentanyl   0.000000
+19      NumRx_Tapentadol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.646
+5         Depression_Ever          0.402
+12          Diabetes_Ever          0.354
+18           PainNEC_Ever          0.325
+9               PTSD_Ever          0.318
+16         Arthritis_Ever          0.302
+11           Obesity_Ever          0.267
+6            Anxiety_Ever          0.264
+13              COPD_Ever          0.159
+22        TobaccoUse_Ever          0.123
+15      HeartFailure_Ever          0.098
+0         AlcoholUse_Ever          0.074
+14            Asthma_Ever          0.074
+19    MyofascialPain_Ever          0.066
+21  FamilyDisruption_Ever          0.060
+10              ADHD_Ever          0.030
+7    BipolarDisorder_Ever          0.029
+1        CannabisUse_Ever          0.016
+24               HIV_Ever          0.009
+8      Schizophrenia_Ever          0.008
+20    EatingDisorder_Ever          0.004
+23              HepC_Ever          0.001
+3       StimulantUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.384
+Tramadol                0.262
+Oxycodone               0.244
+Codeine                 0.090
+Hydromorphone           0.008
+Morphine                0.007
+Buprenorphine           0.005
+Meperidine              0.000
+Methadone               0.000
+Fentanyl                0.000
+Levorphanol             0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.878
+HISPANIC OR LATINO               0.080
+DECLINED TO ANSWER               0.028
+UNKNOWN BY PATIENT               0.014
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.471
+DIVORCED                0.291
+NEVER MARRIED           0.149
+WIDOWED                 0.043
+SEPARATED               0.037
+UNKNOWN                 0.005
+WIDOW/WIDOWER           0.003
+*Missing*               0.002
+SINGLE                  0.001
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.903
+Yes, Screened reports MST                  0.086
+Screened Declines to answer                0.010
+Unknown, not screened                      0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.877
+FEMALE             0.123
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.695
+BLACK OR AFRICAN AMERICAN                           0.213
+DECLINED TO ANSWER                                  0.047
+UNKNOWN BY PATIENT                                  0.013
+AMERICAN INDIAN OR ALASKA NATIVE                    0.010
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.009
+ASIAN                                               0.007
+WHITE NOT OF HISP ORIG                              0.004
+
+------------------------------------------------------------------------------------------
+-------------------- Level 6 | ALL
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  62.708000
+5    TotalDaysSupply_Max  29.271999
+1              NumVisits  23.180000
+4   TotalDaysSupply_Mean  21.020000
+3    TotalDaysSupply_Min  13.983000
+8                MME_Max   8.303000
+7               MME_Mean   7.658000
+2             TotalNumRx   7.107000
+6                MME_Min   6.986000
+17     NumRx_Hydrocodone   4.647000
+11          NumFills_Max   1.434000
+20        NumRx_Tramadol   1.267000
+10         NumFills_Mean   1.217000
+9           NumFills_Min   1.078000
+12       NumRx_Oxycodone   0.777000
+21         NumRx_Codeine   0.285000
+18        NumRx_Morphine   0.049000
+23   NumRx_Buprenorphine   0.040000
+22   NumRx_Hydromorphone   0.029000
+24       NumRx_Methadone   0.007000
+13        NumRx_Fentanyl   0.004000
+14      NumRx_Meperidine   0.002000
+15     NumRx_Levorphanol   0.000000
+16     NumRx_Oxymorphone   0.000000
+19      NumRx_Tapentadol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.657
+5         Depression_Ever          0.429
+18           PainNEC_Ever          0.365
+9               PTSD_Ever          0.334
+12          Diabetes_Ever          0.328
+6            Anxiety_Ever          0.293
+16         Arthritis_Ever          0.284
+11           Obesity_Ever          0.248
+13              COPD_Ever          0.183
+22        TobaccoUse_Ever          0.164
+0         AlcoholUse_Ever          0.115
+15      HeartFailure_Ever          0.096
+14            Asthma_Ever          0.070
+21  FamilyDisruption_Ever          0.064
+19    MyofascialPain_Ever          0.063
+7    BipolarDisorder_Ever          0.043
+10              ADHD_Ever          0.035
+1        CannabisUse_Ever          0.031
+24               HIV_Ever          0.012
+8      Schizophrenia_Ever          0.010
+23              HepC_Ever          0.005
+20    EatingDisorder_Ever          0.004
+3       StimulantUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.404
+Tramadol                0.246
+Oxycodone               0.244
+Codeine                 0.079
+Morphine                0.010
+Hydromorphone           0.010
+Buprenorphine           0.006
+Meperidine              0.001
+Fentanyl                0.000
+Tapentadol              0.000
+Methadone               0.000
+Levorphanol             0.000
+Oxymorphone             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.885
+HISPANIC OR LATINO               0.072
+DECLINED TO ANSWER               0.030
+UNKNOWN BY PATIENT               0.013
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.407
+DIVORCED                0.317
+NEVER MARRIED           0.166
+SEPARATED               0.057
+WIDOWED                 0.043
+UNKNOWN                 0.004
+WIDOW/WIDOWER           0.003
+SINGLE                  0.001
+*Missing*               0.001
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.902
+Yes, Screened reports MST                  0.087
+Screened Declines to answer                0.010
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.894
+FEMALE             0.106
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.712
+BLACK OR AFRICAN AMERICAN                           0.199
+DECLINED TO ANSWER                                  0.049
+UNKNOWN BY PATIENT                                  0.013
+AMERICAN INDIAN OR ALASKA NATIVE                    0.010
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.008
+ASIAN                                               0.006
+WHITE NOT OF HISP ORIG                              0.003
+
+------------------------------------------------------------------------------------------
+-------------------- Level 7 | ALL
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  62.495998
+5    TotalDaysSupply_Max  31.804001
+1              NumVisits  26.837000
+4   TotalDaysSupply_Mean  21.961000
+3    TotalDaysSupply_Min  14.059000
+2             TotalNumRx   9.948000
+8                MME_Max   8.792000
+7               MME_Mean   7.900000
+6                MME_Min   7.012000
+17     NumRx_Hydrocodone   6.185000
+12       NumRx_Oxycodone   1.735000
+11          NumFills_Max   1.465000
+20        NumRx_Tramadol   1.354000
+10         NumFills_Mean   1.206000
+9           NumFills_Min   1.072000
+21         NumRx_Codeine   0.328000
+18        NumRx_Morphine   0.212000
+23   NumRx_Buprenorphine   0.070000
+22   NumRx_Hydromorphone   0.037000
+13        NumRx_Fentanyl   0.018000
+24       NumRx_Methadone   0.004000
+14      NumRx_Meperidine   0.003000
+19      NumRx_Tapentadol   0.001000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.671
+5         Depression_Ever          0.474
+18           PainNEC_Ever          0.429
+9               PTSD_Ever          0.364
+12          Diabetes_Ever          0.323
+6            Anxiety_Ever          0.322
+16         Arthritis_Ever          0.290
+11           Obesity_Ever          0.247
+22        TobaccoUse_Ever          0.232
+13              COPD_Ever          0.203
+0         AlcoholUse_Ever          0.185
+15      HeartFailure_Ever          0.104
+21  FamilyDisruption_Ever          0.073
+19    MyofascialPain_Ever          0.069
+7    BipolarDisorder_Ever          0.067
+14            Asthma_Ever          0.067
+1        CannabisUse_Ever          0.055
+10              ADHD_Ever          0.035
+23              HepC_Ever          0.016
+8      Schizophrenia_Ever          0.012
+24               HIV_Ever          0.011
+20    EatingDisorder_Ever          0.004
+3       StimulantUse_Ever          0.001
+4    HallucinogenUse_Ever          0.001
+2         CocaineUse_Ever          0.001
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.422
+Oxycodone               0.254
+Tramadol                0.217
+Codeine                 0.072
+Morphine                0.016
+Hydromorphone           0.010
+Buprenorphine           0.007
+Fentanyl                0.001
+Meperidine              0.001
+Tapentadol              0.000
+Methadone               0.000
+Oxymorphone             0.000
+Levorphanol             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.898
+HISPANIC OR LATINO               0.063
+DECLINED TO ANSWER               0.026
+UNKNOWN BY PATIENT               0.013
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.372
+DIVORCED                0.340
+NEVER MARRIED           0.173
+SEPARATED               0.061
+WIDOWED                 0.045
+UNKNOWN                 0.003
+WIDOW/WIDOWER           0.003
+SINGLE                  0.001
+*Missing*               0.001
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.887
+Yes, Screened reports MST                  0.098
+Screened Declines to answer                0.014
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.902
+FEMALE             0.098
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.728
+BLACK OR AFRICAN AMERICAN                           0.189
+DECLINED TO ANSWER                                  0.044
+UNKNOWN BY PATIENT                                  0.012
+AMERICAN INDIAN OR ALASKA NATIVE                    0.009
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.008
+WHITE NOT OF HISP ORIG                              0.005
+ASIAN                                               0.004
+
+------------------------------------------------------------------------------------------
+-------------------- Level 8 | ALL
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  62.983002
+5    TotalDaysSupply_Max  33.064999
+1              NumVisits  32.946999
+4   TotalDaysSupply_Mean  22.462999
+2             TotalNumRx  14.429000
+3    TotalDaysSupply_Min  13.582000
+8                MME_Max  10.244000
+7               MME_Mean   8.690000
+6                MME_Min   7.309000
+17     NumRx_Hydrocodone   7.085000
+12       NumRx_Oxycodone   4.326000
+11          NumFills_Max   1.449000
+20        NumRx_Tramadol   1.283000
+10         NumFills_Mean   1.171000
+18        NumRx_Morphine   1.063000
+9           NumFills_Min   1.052000
+21         NumRx_Codeine   0.318000
+23   NumRx_Buprenorphine   0.131000
+13        NumRx_Fentanyl   0.080000
+22   NumRx_Hydromorphone   0.070000
+24       NumRx_Methadone   0.056000
+19      NumRx_Tapentadol   0.011000
+14      NumRx_Meperidine   0.005000
+16     NumRx_Oxymorphone   0.001000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.706
+5         Depression_Ever          0.518
+18           PainNEC_Ever          0.501
+9               PTSD_Ever          0.385
+6            Anxiety_Ever          0.353
+12          Diabetes_Ever          0.326
+16         Arthritis_Ever          0.306
+22        TobaccoUse_Ever          0.301
+0         AlcoholUse_Ever          0.286
+11           Obesity_Ever          0.262
+13              COPD_Ever          0.238
+15      HeartFailure_Ever          0.121
+1        CannabisUse_Ever          0.099
+7    BipolarDisorder_Ever          0.093
+21  FamilyDisruption_Ever          0.084
+19    MyofascialPain_Ever          0.081
+14            Asthma_Ever          0.071
+23              HepC_Ever          0.052
+10              ADHD_Ever          0.037
+8      Schizophrenia_Ever          0.014
+2         CocaineUse_Ever          0.011
+24               HIV_Ever          0.011
+3       StimulantUse_Ever          0.004
+20    EatingDisorder_Ever          0.004
+4    HallucinogenUse_Ever          0.001
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.390
+Oxycodone               0.304
+Tramadol                0.185
+Codeine                 0.058
+Morphine                0.036
+Hydromorphone           0.012
+Buprenorphine           0.008
+Fentanyl                0.004
+Methadone               0.001
+Tapentadol              0.001
+Meperidine              0.001
+Oxymorphone             0.000
+Levorphanol             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.902
+HISPANIC OR LATINO               0.059
+DECLINED TO ANSWER               0.028
+UNKNOWN BY PATIENT               0.012
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.365
+DIVORCED                0.355
+NEVER MARRIED           0.167
+SEPARATED               0.064
+WIDOWED                 0.042
+WIDOW/WIDOWER           0.003
+UNKNOWN                 0.002
+SINGLE                  0.001
+*Missing*               0.001
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.878
+Yes, Screened reports MST                  0.104
+Screened Declines to answer                0.017
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.909
+FEMALE             0.091
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.741
+BLACK OR AFRICAN AMERICAN                           0.178
+DECLINED TO ANSWER                                  0.044
+UNKNOWN BY PATIENT                                  0.013
+AMERICAN INDIAN OR ALASKA NATIVE                    0.011
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.007
+WHITE NOT OF HISP ORIG                              0.004
+ASIAN                                               0.003
+
+------------------------------------------------------------------------------------------
+-------------------- Level 9 | ALL
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  64.037003
+1              NumVisits  41.178001
+5    TotalDaysSupply_Max  34.007999
+4   TotalDaysSupply_Mean  22.632000
+2             TotalNumRx  20.952999
+8                MME_Max  15.427000
+3    TotalDaysSupply_Min  12.859000
+7               MME_Mean  11.298000
+6                MME_Min   8.044000
+12       NumRx_Oxycodone   7.739000
+17     NumRx_Hydrocodone   6.349000
+18        NumRx_Morphine   4.035000
+11          NumFills_Max   1.441000
+20        NumRx_Tramadol   1.162000
+10         NumFills_Mean   1.132000
+9           NumFills_Min   1.035000
+24       NumRx_Methadone   0.566000
+13        NumRx_Fentanyl   0.327000
+21         NumRx_Codeine   0.287000
+23   NumRx_Buprenorphine   0.258000
+22   NumRx_Hydromorphone   0.190000
+19      NumRx_Tapentadol   0.034000
+14      NumRx_Meperidine   0.003000
+16     NumRx_Oxymorphone   0.003000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.734
+18           PainNEC_Ever          0.582
+5         Depression_Ever          0.558
+9               PTSD_Ever          0.395
+6            Anxiety_Ever          0.380
+22        TobaccoUse_Ever          0.357
+0         AlcoholUse_Ever          0.355
+12          Diabetes_Ever          0.347
+16         Arthritis_Ever          0.332
+13              COPD_Ever          0.278
+11           Obesity_Ever          0.274
+1        CannabisUse_Ever          0.158
+15      HeartFailure_Ever          0.138
+23              HepC_Ever          0.123
+7    BipolarDisorder_Ever          0.106
+21  FamilyDisruption_Ever          0.099
+2         CocaineUse_Ever          0.095
+19    MyofascialPain_Ever          0.090
+14            Asthma_Ever          0.072
+3       StimulantUse_Ever          0.035
+10              ADHD_Ever          0.034
+8      Schizophrenia_Ever          0.020
+24               HIV_Ever          0.017
+20    EatingDisorder_Ever          0.005
+4    HallucinogenUse_Ever          0.001
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Oxycodone               0.333
+Hydrocodone             0.311
+Tramadol                0.157
+Morphine                0.101
+Codeine                 0.053
+Methadone               0.013
+Hydromorphone           0.013
+Fentanyl                0.010
+Buprenorphine           0.007
+Tapentadol              0.001
+Meperidine              0.000
+Oxymorphone             0.000
+Levorphanol             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.908
+HISPANIC OR LATINO               0.053
+DECLINED TO ANSWER               0.027
+UNKNOWN BY PATIENT               0.012
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+DIVORCED                0.370
+MARRIED                 0.346
+NEVER MARRIED           0.167
+SEPARATED               0.066
+WIDOWED                 0.044
+WIDOW/WIDOWER           0.003
+UNKNOWN                 0.002
+SINGLE                  0.001
+*Missing*               0.000
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.881
+Yes, Screened reports MST                  0.101
+Screened Declines to answer                0.017
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.916
+FEMALE             0.084
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.711
+BLACK OR AFRICAN AMERICAN                           0.211
+DECLINED TO ANSWER                                  0.042
+UNKNOWN BY PATIENT                                  0.011
+AMERICAN INDIAN OR ALASKA NATIVE                    0.010
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.006
+WHITE NOT OF HISP ORIG                              0.005
+ASIAN                                               0.003
+
+------------------------------------------------------------------------------------------
+-------------------- Level 10 | ALL
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  63.616001
+1              NumVisits  55.306999
+5    TotalDaysSupply_Max  33.244999
+2             TotalNumRx  24.506001
+4   TotalDaysSupply_Mean  21.617001
+8                MME_Max  20.166000
+7               MME_Mean  13.582000
+3    TotalDaysSupply_Min  10.348000
+12       NumRx_Oxycodone   9.360000
+6                MME_Min   8.437000
+18        NumRx_Morphine   5.578000
+17     NumRx_Hydrocodone   5.185000
+24       NumRx_Methadone   1.704000
+11          NumFills_Max   1.424000
+10         NumFills_Mean   1.112000
+20        NumRx_Tramadol   1.050000
+9           NumFills_Min   1.030000
+13        NumRx_Fentanyl   0.541000
+23   NumRx_Buprenorphine   0.377000
+22   NumRx_Hydromorphone   0.363000
+21         NumRx_Codeine   0.284000
+19      NumRx_Tapentadol   0.053000
+16     NumRx_Oxymorphone   0.007000
+14      NumRx_Meperidine   0.005000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.762
+18           PainNEC_Ever          0.674
+5         Depression_Ever          0.657
+22        TobaccoUse_Ever          0.485
+0         AlcoholUse_Ever          0.471
+6            Anxiety_Ever          0.455
+9               PTSD_Ever          0.449
+12          Diabetes_Ever          0.353
+16         Arthritis_Ever          0.349
+13              COPD_Ever          0.331
+11           Obesity_Ever          0.283
+1        CannabisUse_Ever          0.258
+2         CocaineUse_Ever          0.239
+23              HepC_Ever          0.184
+15      HeartFailure_Ever          0.159
+7    BipolarDisorder_Ever          0.145
+3       StimulantUse_Ever          0.133
+21  FamilyDisruption_Ever          0.124
+19    MyofascialPain_Ever          0.098
+14            Asthma_Ever          0.082
+10              ADHD_Ever          0.041
+8      Schizophrenia_Ever          0.032
+24               HIV_Ever          0.022
+20    EatingDisorder_Ever          0.006
+4    HallucinogenUse_Ever          0.004
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Oxycodone               0.329
+Hydrocodone             0.275
+Tramadol                0.148
+Morphine                0.116
+Codeine                 0.051
+Methadone               0.045
+Hydromorphone           0.017
+Fentanyl                0.012
+Buprenorphine           0.005
+Tapentadol              0.001
+Meperidine              0.001
+Oxymorphone             0.000
+Levorphanol             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.904
+HISPANIC OR LATINO               0.056
+DECLINED TO ANSWER               0.029
+UNKNOWN BY PATIENT               0.012
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+DIVORCED                0.393
+MARRIED                 0.301
+NEVER MARRIED           0.177
+SEPARATED               0.079
+WIDOWED                 0.043
+WIDOW/WIDOWER           0.004
+UNKNOWN                 0.002
+SINGLE                  0.001
+*Missing*               0.000
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.850
+Yes, Screened reports MST                  0.130
+Screened Declines to answer                0.019
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.916
+FEMALE             0.084
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.679
+BLACK OR AFRICAN AMERICAN                           0.244
+DECLINED TO ANSWER                                  0.042
+UNKNOWN BY PATIENT                                  0.012
+AMERICAN INDIAN OR ALASKA NATIVE                    0.010
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.006
+WHITE NOT OF HISP ORIG                              0.004
+ASIAN                                               0.003
+
+------------------------------------------------------------------------------------------
+-------------------- Level 11 | ALL
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+1              NumVisits  76.488998
+0                    Age  62.159000
+5    TotalDaysSupply_Max  32.497002
+2             TotalNumRx  22.927000
+8                MME_Max  22.829000
+4   TotalDaysSupply_Mean  20.202000
+7               MME_Mean  15.274000
+12       NumRx_Oxycodone   9.377000
+6                MME_Min   9.376000
+3    TotalDaysSupply_Min   8.611000
+18        NumRx_Morphine   4.041000
+17     NumRx_Hydrocodone   3.773000
+24       NumRx_Methadone   2.995000
+11          NumFills_Max   1.427000
+20        NumRx_Tramadol   1.127000
+10         NumFills_Mean   1.101000
+9           NumFills_Min   1.026000
+13        NumRx_Fentanyl   0.605000
+22   NumRx_Hydromorphone   0.446000
+23   NumRx_Buprenorphine   0.295000
+21         NumRx_Codeine   0.240000
+19      NumRx_Tapentadol   0.019000
+16     NumRx_Oxymorphone   0.005000
+14      NumRx_Meperidine   0.003000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.762
+5         Depression_Ever          0.734
+18           PainNEC_Ever          0.718
+22        TobaccoUse_Ever          0.635
+0         AlcoholUse_Ever          0.632
+6            Anxiety_Ever          0.552
+9               PTSD_Ever          0.524
+2         CocaineUse_Ever          0.429
+1        CannabisUse_Ever          0.416
+13              COPD_Ever          0.363
+3       StimulantUse_Ever          0.338
+16         Arthritis_Ever          0.337
+12          Diabetes_Ever          0.326
+23              HepC_Ever          0.307
+11           Obesity_Ever          0.269
+7    BipolarDisorder_Ever          0.240
+15      HeartFailure_Ever          0.168
+21  FamilyDisruption_Ever          0.161
+19    MyofascialPain_Ever          0.105
+14            Asthma_Ever          0.090
+10              ADHD_Ever          0.060
+8      Schizophrenia_Ever          0.056
+24               HIV_Ever          0.033
+4    HallucinogenUse_Ever          0.012
+20    EatingDisorder_Ever          0.007
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Oxycodone               0.314
+Hydrocodone             0.249
+Tramadol                0.172
+Methadone               0.097
+Morphine                0.090
+Codeine                 0.048
+Hydromorphone           0.018
+Fentanyl                0.008
+Buprenorphine           0.003
+Meperidine              0.001
+Tapentadol              0.000
+Oxymorphone             0.000
+Levorphanol             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.908
+HISPANIC OR LATINO               0.054
+DECLINED TO ANSWER               0.029
+UNKNOWN BY PATIENT               0.009
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+DIVORCED                0.427
+MARRIED                 0.224
+NEVER MARRIED           0.206
+SEPARATED               0.091
+WIDOWED                 0.045
+WIDOW/WIDOWER           0.004
+UNKNOWN                 0.002
+SINGLE                  0.000
+*Missing*               0.000
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.796
+Yes, Screened reports MST                  0.176
+Screened Declines to answer                0.027
+Unknown, not screened                      0.002
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE                0.93
+FEMALE              0.07
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.693
+BLACK OR AFRICAN AMERICAN                           0.236
+DECLINED TO ANSWER                                  0.039
+UNKNOWN BY PATIENT                                  0.011
+AMERICAN INDIAN OR ALASKA NATIVE                    0.009
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.005
+WHITE NOT OF HISP ORIG                              0.005
+ASIAN                                               0.001
+
+------------------------------------------------------------------------------------------
+-------------------- Level 12 | ALL
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+1              NumVisits  71.297997
+0                    Age  61.375000
+5    TotalDaysSupply_Max  56.772999
+4   TotalDaysSupply_Mean  42.403999
+8                MME_Max  38.601002
+7               MME_Mean  33.012001
+6                MME_Min  26.899000
+3    TotalDaysSupply_Min  26.176001
+2             TotalNumRx  18.903000
+24       NumRx_Methadone  10.123000
+12       NumRx_Oxycodone   4.331000
+18        NumRx_Morphine   1.539000
+17     NumRx_Hydrocodone   1.428000
+11          NumFills_Max   1.339000
+10         NumFills_Mean   1.060000
+9           NumFills_Min   1.014000
+20        NumRx_Tramadol   0.515000
+22   NumRx_Hydromorphone   0.476000
+13        NumRx_Fentanyl   0.223000
+21         NumRx_Codeine   0.136000
+23   NumRx_Buprenorphine   0.123000
+19      NumRx_Tapentadol   0.006000
+16     NumRx_Oxymorphone   0.002000
+14      NumRx_Meperidine   0.001000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+5         Depression_Ever          0.668
+22        TobaccoUse_Ever          0.650
+0         AlcoholUse_Ever          0.572
+17   ChronicBackPain_Ever          0.571
+9               PTSD_Ever          0.503
+2         CocaineUse_Ever          0.498
+18           PainNEC_Ever          0.493
+23              HepC_Ever          0.485
+6            Anxiety_Ever          0.467
+1        CannabisUse_Ever          0.393
+3       StimulantUse_Ever          0.332
+13              COPD_Ever          0.292
+12          Diabetes_Ever          0.255
+16         Arthritis_Ever          0.229
+7    BipolarDisorder_Ever          0.210
+11           Obesity_Ever          0.166
+21  FamilyDisruption_Ever          0.140
+15      HeartFailure_Ever          0.105
+10              ADHD_Ever          0.068
+14            Asthma_Ever          0.062
+19    MyofascialPain_Ever          0.059
+8      Schizophrenia_Ever          0.058
+24               HIV_Ever          0.040
+4    HallucinogenUse_Ever          0.015
+20    EatingDisorder_Ever          0.006
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Methadone               0.601
+Oxycodone               0.157
+Hydrocodone             0.102
+Tramadol                0.073
+Morphine                0.031
+Codeine                 0.016
+Hydromorphone           0.015
+Fentanyl                0.002
+Buprenorphine           0.002
+Meperidine              0.001
+Levorphanol             0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.920
+HISPANIC OR LATINO               0.058
+DECLINED TO ANSWER               0.017
+UNKNOWN BY PATIENT               0.006
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+DIVORCED                0.386
+NEVER MARRIED           0.269
+MARRIED                 0.168
+SEPARATED               0.116
+WIDOWED                 0.060
+WIDOW/WIDOWER           0.001
+COMMON-LAW              0.000
+*Missing*               0.000
+UNKNOWN                 0.000
+SINGLE                  0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.788
+Yes, Screened reports MST                  0.182
+Screened Declines to answer                0.031
+Unknown, not screened                      0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.956
+FEMALE             0.044
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.612
+BLACK OR AFRICAN AMERICAN                           0.338
+DECLINED TO ANSWER                                  0.027
+UNKNOWN BY PATIENT                                  0.008
+AMERICAN INDIAN OR ALASKA NATIVE                    0.007
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.004
+WHITE NOT OF HISP ORIG                              0.004
+ASIAN                                               0.000
+
+------------------------------------------------------------------------------------------
+-------------------- Level 1 | POSITIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  73.987999
+5    TotalDaysSupply_Max  27.048000
+4   TotalDaysSupply_Mean  20.754999
+3    TotalDaysSupply_Min  15.756000
+1              NumVisits  13.793000
+8                MME_Max   8.038000
+7               MME_Mean   7.606000
+6                MME_Min   7.152000
+2             TotalNumRx   2.353000
+11          NumFills_Max   1.478000
+20        NumRx_Tramadol   1.352000
+10         NumFills_Mean   1.298000
+9           NumFills_Min   1.155000
+17     NumRx_Hydrocodone   0.556000
+12       NumRx_Oxycodone   0.317000
+21         NumRx_Codeine   0.129000
+13        NumRx_Fentanyl   0.000000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+14      NumRx_Meperidine   0.000000
+18        NumRx_Morphine   0.000000
+19      NumRx_Tapentadol   0.000000
+22   NumRx_Hydromorphone   0.000000
+23   NumRx_Buprenorphine   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.581
+12          Diabetes_Ever          0.556
+16         Arthritis_Ever          0.491
+11           Obesity_Ever          0.468
+5         Depression_Ever          0.243
+13              COPD_Ever          0.163
+9               PTSD_Ever          0.155
+15      HeartFailure_Ever          0.082
+14            Asthma_Ever          0.071
+6            Anxiety_Ever          0.065
+18           PainNEC_Ever          0.055
+19    MyofascialPain_Ever          0.048
+21  FamilyDisruption_Ever          0.046
+22        TobaccoUse_Ever          0.033
+20    EatingDisorder_Ever          0.007
+0         AlcoholUse_Ever          0.000
+1        CannabisUse_Ever          0.000
+8      Schizophrenia_Ever          0.000
+7    BipolarDisorder_Ever          0.000
+3       StimulantUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+10              ADHD_Ever          0.000
+23              HepC_Ever          0.000
+24               HIV_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Tramadol                0.375
+Hydrocodone             0.283
+Oxycodone               0.182
+Codeine                 0.160
+Buprenorphine           0.000
+Hydromorphone           0.000
+Fentanyl                0.000
+Levorphanol             0.000
+Meperidine              0.000
+Morphine                0.000
+Methadone               0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.903
+HISPANIC OR LATINO               0.088
+DECLINED TO ANSWER               0.009
+UNKNOWN BY PATIENT               0.000
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.903
+DIVORCED                0.033
+NEVER MARRIED           0.031
+UNKNOWN                 0.018
+WIDOWED                 0.015
+*Missing*               0.000
+SEPARATED               0.000
+COMMON-LAW              0.000
+SINGLE                  0.000
+WIDOW/WIDOWER           0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.993
+Screened Declines to answer                0.007
+Unknown, not screened                      0.000
+Yes, Screened reports MST                  0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE                0.88
+FEMALE              0.12
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.739
+BLACK OR AFRICAN AMERICAN                           0.176
+AMERICAN INDIAN OR ALASKA NATIVE                    0.035
+DECLINED TO ANSWER                                  0.027
+WHITE NOT OF HISP ORIG                              0.016
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.007
+ASIAN                                               0.000
+UNKNOWN BY PATIENT                                  0.000
+
+------------------------------------------------------------------------------------------
+-------------------- Level 2 | POSITIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  70.025002
+5    TotalDaysSupply_Max  25.426001
+4   TotalDaysSupply_Mean  19.912001
+1              NumVisits  17.844000
+3    TotalDaysSupply_Min  14.541000
+8                MME_Max   7.709000
+7               MME_Mean   7.407000
+6                MME_Min   7.029000
+2             TotalNumRx   1.876000
+11          NumFills_Max   1.405000
+10         NumFills_Mean   1.253000
+9           NumFills_Min   1.118000
+20        NumRx_Tramadol   0.841000
+17     NumRx_Hydrocodone   0.513000
+12       NumRx_Oxycodone   0.411000
+21         NumRx_Codeine   0.102000
+18        NumRx_Morphine   0.009000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+14      NumRx_Meperidine   0.000000
+13        NumRx_Fentanyl   0.000000
+19      NumRx_Tapentadol   0.000000
+22   NumRx_Hydromorphone   0.000000
+23   NumRx_Buprenorphine   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.581
+12          Diabetes_Ever          0.511
+16         Arthritis_Ever          0.505
+11           Obesity_Ever          0.455
+5         Depression_Ever          0.313
+9               PTSD_Ever          0.245
+6            Anxiety_Ever          0.165
+15      HeartFailure_Ever          0.163
+13              COPD_Ever          0.162
+14            Asthma_Ever          0.115
+18           PainNEC_Ever          0.109
+22        TobaccoUse_Ever          0.048
+19    MyofascialPain_Ever          0.047
+21  FamilyDisruption_Ever          0.030
+10              ADHD_Ever          0.016
+0         AlcoholUse_Ever          0.014
+8      Schizophrenia_Ever          0.013
+20    EatingDisorder_Ever          0.009
+7    BipolarDisorder_Ever          0.000
+3       StimulantUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+1        CannabisUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+23              HepC_Ever          0.000
+24               HIV_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.379
+Oxycodone               0.286
+Tramadol                0.273
+Codeine                 0.062
+Buprenorphine           0.000
+Hydromorphone           0.000
+Fentanyl                0.000
+Levorphanol             0.000
+Meperidine              0.000
+Morphine                0.000
+Methadone               0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.869
+HISPANIC OR LATINO               0.098
+DECLINED TO ANSWER               0.024
+UNKNOWN BY PATIENT               0.009
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.679
+DIVORCED                0.223
+NEVER MARRIED           0.046
+WIDOWED                 0.044
+UNKNOWN                 0.004
+SEPARATED               0.004
+*Missing*               0.000
+COMMON-LAW              0.000
+SINGLE                  0.000
+WIDOW/WIDOWER           0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.929
+Yes, Screened reports MST                  0.057
+Screened Declines to answer                0.014
+Unknown, not screened                      0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.861
+FEMALE             0.139
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.707
+BLACK OR AFRICAN AMERICAN                           0.219
+DECLINED TO ANSWER                                  0.041
+AMERICAN INDIAN OR ALASKA NATIVE                    0.015
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.013
+UNKNOWN BY PATIENT                                  0.005
+ASIAN                                               0.000
+WHITE NOT OF HISP ORIG                              0.000
+
+------------------------------------------------------------------------------------------
+-------------------- Level 3 | POSITIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  69.371002
+5    TotalDaysSupply_Max  30.129999
+4   TotalDaysSupply_Mean  22.577000
+1              NumVisits  18.518999
+3    TotalDaysSupply_Min  16.045000
+8                MME_Max   7.796000
+7               MME_Mean   7.397000
+6                MME_Min   6.962000
+2             TotalNumRx   2.812000
+11          NumFills_Max   1.552000
+10         NumFills_Mean   1.329000
+20        NumRx_Tramadol   1.316000
+9           NumFills_Min   1.144000
+17     NumRx_Hydrocodone   0.903000
+12       NumRx_Oxycodone   0.277000
+21         NumRx_Codeine   0.200000
+23   NumRx_Buprenorphine   0.103000
+22   NumRx_Hydromorphone   0.011000
+18        NumRx_Morphine   0.002000
+14      NumRx_Meperidine   0.000000
+13        NumRx_Fentanyl   0.000000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+19      NumRx_Tapentadol   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.655
+12          Diabetes_Ever          0.471
+16         Arthritis_Ever          0.361
+11           Obesity_Ever          0.332
+5         Depression_Ever          0.264
+9               PTSD_Ever          0.234
+6            Anxiety_Ever          0.201
+13              COPD_Ever          0.195
+18           PainNEC_Ever          0.195
+15      HeartFailure_Ever          0.173
+22        TobaccoUse_Ever          0.091
+14            Asthma_Ever          0.061
+19    MyofascialPain_Ever          0.057
+21  FamilyDisruption_Ever          0.047
+0         AlcoholUse_Ever          0.019
+8      Schizophrenia_Ever          0.019
+7    BipolarDisorder_Ever          0.017
+10              ADHD_Ever          0.014
+1        CannabisUse_Ever          0.009
+24               HIV_Ever          0.008
+20    EatingDisorder_Ever          0.006
+3       StimulantUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+23              HepC_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Tramadol                0.366
+Hydrocodone             0.347
+Oxycodone               0.172
+Codeine                 0.102
+Buprenorphine           0.008
+Hydromorphone           0.005
+Fentanyl                0.000
+Levorphanol             0.000
+Meperidine              0.000
+Morphine                0.000
+Methadone               0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.869
+HISPANIC OR LATINO               0.067
+DECLINED TO ANSWER               0.039
+UNKNOWN BY PATIENT               0.025
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.670
+DIVORCED                0.183
+NEVER MARRIED           0.085
+WIDOWED                 0.043
+UNKNOWN                 0.008
+SEPARATED               0.008
+WIDOW/WIDOWER           0.003
+COMMON-LAW              0.000
+*Missing*               0.000
+SINGLE                  0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.922
+Yes, Screened reports MST                  0.065
+Screened Declines to answer                0.013
+Unknown, not screened                      0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.883
+FEMALE             0.117
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.621
+BLACK OR AFRICAN AMERICAN                           0.277
+DECLINED TO ANSWER                                  0.064
+UNKNOWN BY PATIENT                                  0.016
+WHITE NOT OF HISP ORIG                              0.011
+AMERICAN INDIAN OR ALASKA NATIVE                    0.005
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.003
+ASIAN                                               0.002
+
+------------------------------------------------------------------------------------------
+-------------------- Level 4 | POSITIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  66.060997
+5    TotalDaysSupply_Max  27.017000
+1              NumVisits  20.579000
+4   TotalDaysSupply_Mean  19.671000
+3    TotalDaysSupply_Min  13.678000
+8                MME_Max   7.774000
+7               MME_Mean   7.314000
+6                MME_Min   6.892000
+2             TotalNumRx   4.062000
+17     NumRx_Hydrocodone   2.255000
+11          NumFills_Max   1.438000
+10         NumFills_Mean   1.233000
+20        NumRx_Tramadol   1.130000
+9           NumFills_Min   1.082000
+12       NumRx_Oxycodone   0.409000
+21         NumRx_Codeine   0.239000
+23   NumRx_Buprenorphine   0.015000
+22   NumRx_Hydromorphone   0.011000
+18        NumRx_Morphine   0.004000
+14      NumRx_Meperidine   0.000000
+13        NumRx_Fentanyl   0.000000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+19      NumRx_Tapentadol   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.632
+12          Diabetes_Ever          0.453
+5         Depression_Ever          0.366
+16         Arthritis_Ever          0.307
+11           Obesity_Ever          0.293
+18           PainNEC_Ever          0.291
+6            Anxiety_Ever          0.268
+9               PTSD_Ever          0.254
+13              COPD_Ever          0.183
+15      HeartFailure_Ever          0.126
+22        TobaccoUse_Ever          0.122
+19    MyofascialPain_Ever          0.080
+14            Asthma_Ever          0.071
+0         AlcoholUse_Ever          0.060
+21  FamilyDisruption_Ever          0.043
+1        CannabisUse_Ever          0.025
+8      Schizophrenia_Ever          0.019
+10              ADHD_Ever          0.014
+24               HIV_Ever          0.011
+23              HepC_Ever          0.006
+7    BipolarDisorder_Ever          0.006
+3       StimulantUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+20    EatingDisorder_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.395
+Tramadol                0.257
+Oxycodone               0.235
+Codeine                 0.106
+Hydromorphone           0.005
+Buprenorphine           0.002
+Fentanyl                0.000
+Levorphanol             0.000
+Meperidine              0.000
+Morphine                0.000
+Methadone               0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.886
+HISPANIC OR LATINO               0.086
+DECLINED TO ANSWER               0.017
+UNKNOWN BY PATIENT               0.011
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.576
+DIVORCED                0.221
+NEVER MARRIED           0.115
+WIDOWED                 0.057
+SEPARATED               0.026
+WIDOW/WIDOWER           0.004
+SINGLE                  0.002
+COMMON-LAW              0.000
+*Missing*               0.000
+UNKNOWN                 0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.915
+Yes, Screened reports MST                  0.081
+Screened Declines to answer                0.004
+Unknown, not screened                      0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.885
+FEMALE             0.115
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.685
+BLACK OR AFRICAN AMERICAN                           0.215
+DECLINED TO ANSWER                                  0.042
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.024
+AMERICAN INDIAN OR ALASKA NATIVE                    0.011
+WHITE NOT OF HISP ORIG                              0.009
+ASIAN                                               0.008
+UNKNOWN BY PATIENT                                  0.006
+
+------------------------------------------------------------------------------------------
+-------------------- Level 5 | POSITIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  64.242996
+5    TotalDaysSupply_Max  28.245001
+1              NumVisits  23.073999
+4   TotalDaysSupply_Mean  19.683001
+3    TotalDaysSupply_Min  13.151000
+8                MME_Max   7.960000
+7               MME_Mean   7.417000
+6                MME_Min   6.875000
+2             TotalNumRx   5.803000
+17     NumRx_Hydrocodone   3.311000
+11          NumFills_Max   1.451000
+20        NumRx_Tramadol   1.390000
+10         NumFills_Mean   1.213000
+9           NumFills_Min   1.078000
+12       NumRx_Oxycodone   0.722000
+21         NumRx_Codeine   0.280000
+23   NumRx_Buprenorphine   0.047000
+22   NumRx_Hydromorphone   0.029000
+18        NumRx_Morphine   0.022000
+14      NumRx_Meperidine   0.003000
+13        NumRx_Fentanyl   0.000000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+19      NumRx_Tapentadol   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.674
+5         Depression_Ever          0.398
+12          Diabetes_Ever          0.366
+18           PainNEC_Ever          0.320
+9               PTSD_Ever          0.307
+16         Arthritis_Ever          0.297
+6            Anxiety_Ever          0.284
+11           Obesity_Ever          0.281
+13              COPD_Ever          0.186
+22        TobaccoUse_Ever          0.148
+15      HeartFailure_Ever          0.115
+19    MyofascialPain_Ever          0.084
+14            Asthma_Ever          0.083
+0         AlcoholUse_Ever          0.076
+21  FamilyDisruption_Ever          0.070
+7    BipolarDisorder_Ever          0.034
+1        CannabisUse_Ever          0.020
+10              ADHD_Ever          0.014
+24               HIV_Ever          0.012
+8      Schizophrenia_Ever          0.005
+20    EatingDisorder_Ever          0.004
+4    HallucinogenUse_Ever          0.001
+3       StimulantUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+23              HepC_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.385
+Tramadol                0.252
+Oxycodone               0.228
+Codeine                 0.105
+Buprenorphine           0.011
+Hydromorphone           0.010
+Morphine                0.009
+Levorphanol             0.000
+Fentanyl                0.000
+Meperidine              0.000
+Methadone               0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.872
+HISPANIC OR LATINO               0.091
+DECLINED TO ANSWER               0.028
+UNKNOWN BY PATIENT               0.009
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.490
+DIVORCED                0.289
+NEVER MARRIED           0.125
+WIDOWED                 0.050
+SEPARATED               0.041
+UNKNOWN                 0.004
+*Missing*               0.000
+COMMON-LAW              0.000
+SINGLE                  0.000
+WIDOW/WIDOWER           0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.910
+Yes, Screened reports MST                  0.085
+Screened Declines to answer                0.006
+Unknown, not screened                      0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.887
+FEMALE             0.113
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.679
+BLACK OR AFRICAN AMERICAN                           0.228
+DECLINED TO ANSWER                                  0.052
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.013
+AMERICAN INDIAN OR ALASKA NATIVE                    0.010
+UNKNOWN BY PATIENT                                  0.009
+WHITE NOT OF HISP ORIG                              0.005
+ASIAN                                               0.004
+
+------------------------------------------------------------------------------------------
+-------------------- Level 6 | POSITIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  62.979000
+5    TotalDaysSupply_Max  28.100000
+1              NumVisits  22.507999
+4   TotalDaysSupply_Mean  20.683001
+3    TotalDaysSupply_Min  14.179000
+8                MME_Max   8.156000
+7               MME_Mean   7.628000
+2             TotalNumRx   7.281000
+6                MME_Min   6.993000
+17     NumRx_Hydrocodone   4.867000
+11          NumFills_Max   1.420000
+20        NumRx_Tramadol   1.283000
+10         NumFills_Mean   1.225000
+9           NumFills_Min   1.104000
+12       NumRx_Oxycodone   0.838000
+21         NumRx_Codeine   0.217000
+22   NumRx_Hydromorphone   0.034000
+23   NumRx_Buprenorphine   0.027000
+18        NumRx_Morphine   0.012000
+14      NumRx_Meperidine   0.003000
+13        NumRx_Fentanyl   0.000000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+19      NumRx_Tapentadol   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.621
+5         Depression_Ever          0.428
+18           PainNEC_Ever          0.349
+9               PTSD_Ever          0.339
+12          Diabetes_Ever          0.330
+6            Anxiety_Ever          0.280
+16         Arthritis_Ever          0.269
+11           Obesity_Ever          0.227
+13              COPD_Ever          0.214
+22        TobaccoUse_Ever          0.167
+15      HeartFailure_Ever          0.112
+0         AlcoholUse_Ever          0.108
+21  FamilyDisruption_Ever          0.067
+14            Asthma_Ever          0.059
+19    MyofascialPain_Ever          0.057
+7    BipolarDisorder_Ever          0.050
+10              ADHD_Ever          0.048
+1        CannabisUse_Ever          0.046
+8      Schizophrenia_Ever          0.019
+24               HIV_Ever          0.013
+20    EatingDisorder_Ever          0.003
+23              HepC_Ever          0.003
+3       StimulantUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.409
+Oxycodone               0.267
+Tramadol                0.237
+Codeine                 0.074
+Hydromorphone           0.007
+Morphine                0.003
+Buprenorphine           0.003
+Fentanyl                0.000
+Levorphanol             0.000
+Methadone               0.000
+Meperidine              0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.882
+HISPANIC OR LATINO               0.075
+DECLINED TO ANSWER               0.024
+UNKNOWN BY PATIENT               0.018
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.400
+DIVORCED                0.318
+NEVER MARRIED           0.154
+SEPARATED               0.072
+WIDOWED                 0.040
+UNKNOWN                 0.010
+WIDOW/WIDOWER           0.006
+SINGLE                  0.001
+*Missing*               0.000
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.906
+Yes, Screened reports MST                  0.086
+Screened Declines to answer                0.008
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE                0.92
+FEMALE              0.08
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.720
+BLACK OR AFRICAN AMERICAN                           0.206
+DECLINED TO ANSWER                                  0.029
+UNKNOWN BY PATIENT                                  0.014
+AMERICAN INDIAN OR ALASKA NATIVE                    0.011
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.008
+ASIAN                                               0.007
+WHITE NOT OF HISP ORIG                              0.006
+
+------------------------------------------------------------------------------------------
+-------------------- Level 7 | POSITIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  62.801998
+5    TotalDaysSupply_Max  29.997999
+1              NumVisits  23.253000
+4   TotalDaysSupply_Mean  21.073000
+3    TotalDaysSupply_Min  14.379000
+2             TotalNumRx  10.198000
+8                MME_Max   8.510000
+7               MME_Mean   7.789000
+6                MME_Min   7.054000
+17     NumRx_Hydrocodone   6.399000
+12       NumRx_Oxycodone   1.646000
+11          NumFills_Max   1.428000
+10         NumFills_Mean   1.186000
+20        NumRx_Tramadol   1.184000
+9           NumFills_Min   1.075000
+18        NumRx_Morphine   0.458000
+21         NumRx_Codeine   0.362000
+23   NumRx_Buprenorphine   0.114000
+22   NumRx_Hydromorphone   0.035000
+14      NumRx_Meperidine   0.000000
+13        NumRx_Fentanyl   0.000000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+19      NumRx_Tapentadol   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.615
+5         Depression_Ever          0.456
+18           PainNEC_Ever          0.427
+9               PTSD_Ever          0.360
+6            Anxiety_Ever          0.323
+12          Diabetes_Ever          0.316
+16         Arthritis_Ever          0.268
+11           Obesity_Ever          0.210
+13              COPD_Ever          0.205
+22        TobaccoUse_Ever          0.188
+0         AlcoholUse_Ever          0.178
+7    BipolarDisorder_Ever          0.087
+15      HeartFailure_Ever          0.082
+21  FamilyDisruption_Ever          0.067
+14            Asthma_Ever          0.050
+1        CannabisUse_Ever          0.047
+19    MyofascialPain_Ever          0.045
+10              ADHD_Ever          0.035
+23              HepC_Ever          0.017
+8      Schizophrenia_Ever          0.017
+24               HIV_Ever          0.014
+2         CocaineUse_Ever          0.002
+20    EatingDisorder_Ever          0.002
+4    HallucinogenUse_Ever          0.001
+3       StimulantUse_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.443
+Oxycodone               0.250
+Tramadol                0.193
+Codeine                 0.081
+Morphine                0.019
+Hydromorphone           0.009
+Buprenorphine           0.005
+Fentanyl                0.000
+Levorphanol             0.000
+Methadone               0.000
+Meperidine              0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.912
+HISPANIC OR LATINO               0.051
+DECLINED TO ANSWER               0.025
+UNKNOWN BY PATIENT               0.012
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.352
+DIVORCED                0.328
+NEVER MARRIED           0.177
+SEPARATED               0.071
+WIDOWED                 0.065
+WIDOW/WIDOWER           0.003
+SINGLE                  0.002
+UNKNOWN                 0.002
+*Missing*               0.000
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.884
+Yes, Screened reports MST                  0.098
+Screened Declines to answer                0.016
+Unknown, not screened                      0.002
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.912
+FEMALE             0.088
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.748
+BLACK OR AFRICAN AMERICAN                           0.173
+DECLINED TO ANSWER                                  0.040
+AMERICAN INDIAN OR ALASKA NATIVE                    0.011
+UNKNOWN BY PATIENT                                  0.010
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.010
+WHITE NOT OF HISP ORIG                              0.006
+ASIAN                                               0.002
+
+------------------------------------------------------------------------------------------
+-------------------- Level 8 | POSITIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  63.737000
+5    TotalDaysSupply_Max  33.430000
+1              NumVisits  32.352001
+4   TotalDaysSupply_Mean  22.903999
+2             TotalNumRx  15.050000
+3    TotalDaysSupply_Min  13.578000
+8                MME_Max  10.266000
+7               MME_Mean   8.630000
+17     NumRx_Hydrocodone   7.214000
+6                MME_Min   7.191000
+12       NumRx_Oxycodone   4.366000
+11          NumFills_Max   1.463000
+18        NumRx_Morphine   1.413000
+20        NumRx_Tramadol   1.291000
+10         NumFills_Mean   1.181000
+9           NumFills_Min   1.059000
+21         NumRx_Codeine   0.335000
+23   NumRx_Buprenorphine   0.151000
+13        NumRx_Fentanyl   0.147000
+22   NumRx_Hydromorphone   0.079000
+24       NumRx_Methadone   0.053000
+14      NumRx_Meperidine   0.001000
+19      NumRx_Tapentadol   0.001000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.707
+5         Depression_Ever          0.524
+18           PainNEC_Ever          0.521
+9               PTSD_Ever          0.372
+12          Diabetes_Ever          0.344
+6            Anxiety_Ever          0.342
+22        TobaccoUse_Ever          0.308
+16         Arthritis_Ever          0.306
+0         AlcoholUse_Ever          0.269
+11           Obesity_Ever          0.256
+13              COPD_Ever          0.254
+15      HeartFailure_Ever          0.132
+7    BipolarDisorder_Ever          0.104
+1        CannabisUse_Ever          0.093
+21  FamilyDisruption_Ever          0.087
+19    MyofascialPain_Ever          0.080
+14            Asthma_Ever          0.068
+23              HepC_Ever          0.059
+10              ADHD_Ever          0.027
+8      Schizophrenia_Ever          0.020
+2         CocaineUse_Ever          0.014
+24               HIV_Ever          0.012
+3       StimulantUse_Ever          0.004
+20    EatingDisorder_Ever          0.003
+4    HallucinogenUse_Ever          0.002
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.387
+Oxycodone               0.304
+Tramadol                0.186
+Codeine                 0.058
+Morphine                0.041
+Hydromorphone           0.011
+Buprenorphine           0.010
+Fentanyl                0.002
+Methadone               0.002
+Tapentadol              0.001
+Meperidine              0.001
+Levorphanol             0.000
+Oxymorphone             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.908
+HISPANIC OR LATINO               0.056
+DECLINED TO ANSWER               0.027
+UNKNOWN BY PATIENT               0.010
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.378
+DIVORCED                0.357
+NEVER MARRIED           0.152
+SEPARATED               0.065
+WIDOWED                 0.045
+WIDOW/WIDOWER           0.003
+UNKNOWN                 0.000
+COMMON-LAW              0.000
+*Missing*               0.000
+SINGLE                  0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.871
+Yes, Screened reports MST                  0.108
+Screened Declines to answer                0.021
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.913
+FEMALE             0.087
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.733
+BLACK OR AFRICAN AMERICAN                           0.185
+DECLINED TO ANSWER                                  0.048
+UNKNOWN BY PATIENT                                  0.010
+AMERICAN INDIAN OR ALASKA NATIVE                    0.009
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.006
+WHITE NOT OF HISP ORIG                              0.005
+ASIAN                                               0.004
+
+------------------------------------------------------------------------------------------
+-------------------- Level 9 | POSITIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  63.866001
+1              NumVisits  42.500000
+5    TotalDaysSupply_Max  33.945999
+4   TotalDaysSupply_Mean  22.311001
+2             TotalNumRx  20.063000
+8                MME_Max  15.771000
+3    TotalDaysSupply_Min  12.502000
+7               MME_Mean  11.371000
+6                MME_Min   8.028000
+12       NumRx_Oxycodone   7.196000
+17     NumRx_Hydrocodone   6.289000
+18        NumRx_Morphine   3.826000
+11          NumFills_Max   1.450000
+20        NumRx_Tramadol   1.190000
+10         NumFills_Mean   1.130000
+9           NumFills_Min   1.033000
+24       NumRx_Methadone   0.434000
+13        NumRx_Fentanyl   0.336000
+21         NumRx_Codeine   0.308000
+22   NumRx_Hydromorphone   0.250000
+23   NumRx_Buprenorphine   0.218000
+19      NumRx_Tapentadol   0.015000
+14      NumRx_Meperidine   0.001000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.737
+18           PainNEC_Ever          0.579
+5         Depression_Ever          0.560
+9               PTSD_Ever          0.389
+6            Anxiety_Ever          0.388
+22        TobaccoUse_Ever          0.364
+0         AlcoholUse_Ever          0.352
+12          Diabetes_Ever          0.349
+16         Arthritis_Ever          0.342
+13              COPD_Ever          0.283
+11           Obesity_Ever          0.278
+1        CannabisUse_Ever          0.161
+15      HeartFailure_Ever          0.149
+23              HepC_Ever          0.126
+2         CocaineUse_Ever          0.114
+7    BipolarDisorder_Ever          0.112
+21  FamilyDisruption_Ever          0.097
+19    MyofascialPain_Ever          0.096
+14            Asthma_Ever          0.076
+3       StimulantUse_Ever          0.050
+10              ADHD_Ever          0.034
+8      Schizophrenia_Ever          0.019
+24               HIV_Ever          0.016
+20    EatingDisorder_Ever          0.006
+4    HallucinogenUse_Ever          0.002
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Oxycodone               0.328
+Hydrocodone             0.300
+Tramadol                0.172
+Morphine                0.101
+Codeine                 0.056
+Hydromorphone           0.013
+Methadone               0.012
+Fentanyl                0.010
+Buprenorphine           0.006
+Tapentadol              0.001
+Meperidine              0.000
+Levorphanol             0.000
+Oxymorphone             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.913
+HISPANIC OR LATINO               0.049
+DECLINED TO ANSWER               0.026
+UNKNOWN BY PATIENT               0.012
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+DIVORCED                0.366
+MARRIED                 0.356
+NEVER MARRIED           0.171
+SEPARATED               0.061
+WIDOWED                 0.039
+WIDOW/WIDOWER           0.004
+SINGLE                  0.001
+UNKNOWN                 0.001
+COMMON-LAW              0.000
+*Missing*               0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.873
+Yes, Screened reports MST                  0.105
+Screened Declines to answer                0.021
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.911
+FEMALE             0.089
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.714
+BLACK OR AFRICAN AMERICAN                           0.212
+DECLINED TO ANSWER                                  0.039
+UNKNOWN BY PATIENT                                  0.012
+AMERICAN INDIAN OR ALASKA NATIVE                    0.009
+WHITE NOT OF HISP ORIG                              0.005
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.005
+ASIAN                                               0.002
+
+------------------------------------------------------------------------------------------
+-------------------- Level 10 | POSITIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  63.162998
+1              NumVisits  56.928001
+5    TotalDaysSupply_Max  33.377998
+2             TotalNumRx  25.296000
+4   TotalDaysSupply_Mean  21.224001
+8                MME_Max  20.763000
+7               MME_Mean  13.872000
+12       NumRx_Oxycodone   9.874000
+3    TotalDaysSupply_Min   9.835000
+6                MME_Min   8.471000
+18        NumRx_Morphine   5.826000
+17     NumRx_Hydrocodone   4.957000
+24       NumRx_Methadone   1.720000
+11          NumFills_Max   1.439000
+10         NumFills_Mean   1.110000
+20        NumRx_Tramadol   1.086000
+9           NumFills_Min   1.025000
+13        NumRx_Fentanyl   0.722000
+22   NumRx_Hydromorphone   0.408000
+23   NumRx_Buprenorphine   0.377000
+21         NumRx_Codeine   0.254000
+19      NumRx_Tapentadol   0.059000
+16     NumRx_Oxymorphone   0.009000
+14      NumRx_Meperidine   0.004000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.762
+18           PainNEC_Ever          0.675
+5         Depression_Ever          0.669
+22        TobaccoUse_Ever          0.487
+0         AlcoholUse_Ever          0.470
+9               PTSD_Ever          0.464
+6            Anxiety_Ever          0.463
+12          Diabetes_Ever          0.346
+16         Arthritis_Ever          0.344
+13              COPD_Ever          0.327
+11           Obesity_Ever          0.291
+1        CannabisUse_Ever          0.254
+2         CocaineUse_Ever          0.250
+23              HepC_Ever          0.181
+15      HeartFailure_Ever          0.154
+7    BipolarDisorder_Ever          0.146
+3       StimulantUse_Ever          0.142
+21  FamilyDisruption_Ever          0.123
+19    MyofascialPain_Ever          0.100
+14            Asthma_Ever          0.079
+10              ADHD_Ever          0.046
+8      Schizophrenia_Ever          0.034
+24               HIV_Ever          0.019
+20    EatingDisorder_Ever          0.007
+4    HallucinogenUse_Ever          0.003
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Oxycodone               0.323
+Hydrocodone             0.268
+Tramadol                0.158
+Morphine                0.117
+Codeine                 0.052
+Methadone               0.043
+Fentanyl                0.016
+Hydromorphone           0.015
+Buprenorphine           0.005
+Meperidine              0.001
+Tapentadol              0.001
+Levorphanol             0.000
+Oxymorphone             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.895
+HISPANIC OR LATINO               0.060
+DECLINED TO ANSWER               0.031
+UNKNOWN BY PATIENT               0.014
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+DIVORCED                0.386
+MARRIED                 0.311
+NEVER MARRIED           0.180
+SEPARATED               0.076
+WIDOWED                 0.041
+WIDOW/WIDOWER           0.004
+UNKNOWN                 0.002
+SINGLE                  0.001
+*Missing*               0.000
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.846
+Yes, Screened reports MST                  0.135
+Screened Declines to answer                0.018
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.921
+FEMALE             0.079
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.680
+BLACK OR AFRICAN AMERICAN                           0.236
+DECLINED TO ANSWER                                  0.044
+UNKNOWN BY PATIENT                                  0.013
+AMERICAN INDIAN OR ALASKA NATIVE                    0.012
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.006
+ASIAN                                               0.004
+WHITE NOT OF HISP ORIG                              0.004
+
+------------------------------------------------------------------------------------------
+-------------------- Level 11 | POSITIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+1              NumVisits  77.317001
+0                    Age  61.998001
+5    TotalDaysSupply_Max  32.469002
+8                MME_Max  23.466999
+2             TotalNumRx  23.035999
+4   TotalDaysSupply_Mean  20.205000
+7               MME_Mean  15.692000
+12       NumRx_Oxycodone   9.497000
+6                MME_Min   9.483000
+3    TotalDaysSupply_Min   8.617000
+18        NumRx_Morphine   4.061000
+17     NumRx_Hydrocodone   3.602000
+24       NumRx_Methadone   3.125000
+11          NumFills_Max   1.422000
+20        NumRx_Tramadol   1.111000
+10         NumFills_Mean   1.099000
+9           NumFills_Min   1.027000
+13        NumRx_Fentanyl   0.650000
+22   NumRx_Hydromorphone   0.470000
+23   NumRx_Buprenorphine   0.284000
+21         NumRx_Codeine   0.223000
+19      NumRx_Tapentadol   0.005000
+14      NumRx_Meperidine   0.003000
+16     NumRx_Oxymorphone   0.003000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.762
+5         Depression_Ever          0.734
+18           PainNEC_Ever          0.721
+22        TobaccoUse_Ever          0.645
+0         AlcoholUse_Ever          0.625
+6            Anxiety_Ever          0.557
+9               PTSD_Ever          0.524
+2         CocaineUse_Ever          0.439
+1        CannabisUse_Ever          0.420
+13              COPD_Ever          0.361
+3       StimulantUse_Ever          0.348
+16         Arthritis_Ever          0.336
+23              HepC_Ever          0.329
+12          Diabetes_Ever          0.321
+11           Obesity_Ever          0.267
+7    BipolarDisorder_Ever          0.240
+15      HeartFailure_Ever          0.167
+21  FamilyDisruption_Ever          0.162
+19    MyofascialPain_Ever          0.106
+14            Asthma_Ever          0.088
+10              ADHD_Ever          0.062
+8      Schizophrenia_Ever          0.057
+24               HIV_Ever          0.032
+4    HallucinogenUse_Ever          0.014
+20    EatingDisorder_Ever          0.007
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Oxycodone               0.308
+Hydrocodone             0.250
+Tramadol                0.176
+Methadone               0.102
+Morphine                0.089
+Codeine                 0.044
+Hydromorphone           0.019
+Fentanyl                0.009
+Buprenorphine           0.003
+Meperidine              0.001
+Levorphanol             0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.909
+HISPANIC OR LATINO               0.053
+DECLINED TO ANSWER               0.029
+UNKNOWN BY PATIENT               0.009
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+DIVORCED                0.427
+MARRIED                 0.226
+NEVER MARRIED           0.208
+SEPARATED               0.085
+WIDOWED                 0.046
+WIDOW/WIDOWER           0.005
+UNKNOWN                 0.002
+COMMON-LAW              0.000
+*Missing*               0.000
+SINGLE                  0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.797
+Yes, Screened reports MST                  0.175
+Screened Declines to answer                0.026
+Unknown, not screened                      0.002
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.931
+FEMALE             0.069
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.694
+BLACK OR AFRICAN AMERICAN                           0.235
+DECLINED TO ANSWER                                  0.039
+UNKNOWN BY PATIENT                                  0.012
+AMERICAN INDIAN OR ALASKA NATIVE                    0.008
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.006
+WHITE NOT OF HISP ORIG                              0.005
+ASIAN                                               0.001
+
+------------------------------------------------------------------------------------------
+-------------------- Level 12 | POSITIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+1              NumVisits  69.364998
+0                    Age  61.433998
+5    TotalDaysSupply_Max  57.688000
+4   TotalDaysSupply_Mean  43.355999
+8                MME_Max  39.381001
+7               MME_Mean  33.833000
+6                MME_Min  27.726000
+3    TotalDaysSupply_Min  26.863001
+2             TotalNumRx  19.028000
+24       NumRx_Methadone  10.509000
+12       NumRx_Oxycodone   4.207000
+18        NumRx_Morphine   1.514000
+17     NumRx_Hydrocodone   1.374000
+11          NumFills_Max   1.334000
+10         NumFills_Mean   1.057000
+9           NumFills_Min   1.014000
+22   NumRx_Hydromorphone   0.477000
+20        NumRx_Tramadol   0.457000
+13        NumRx_Fentanyl   0.226000
+21         NumRx_Codeine   0.143000
+23   NumRx_Buprenorphine   0.119000
+14      NumRx_Meperidine   0.002000
+15     NumRx_Levorphanol   0.000000
+16     NumRx_Oxymorphone   0.000000
+19      NumRx_Tapentadol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+5         Depression_Ever          0.668
+22        TobaccoUse_Ever          0.644
+0         AlcoholUse_Ever          0.564
+17   ChronicBackPain_Ever          0.562
+9               PTSD_Ever          0.499
+2         CocaineUse_Ever          0.496
+23              HepC_Ever          0.488
+18           PainNEC_Ever          0.480
+6            Anxiety_Ever          0.462
+1        CannabisUse_Ever          0.385
+3       StimulantUse_Ever          0.323
+13              COPD_Ever          0.291
+12          Diabetes_Ever          0.254
+16         Arthritis_Ever          0.228
+7    BipolarDisorder_Ever          0.207
+11           Obesity_Ever          0.165
+21  FamilyDisruption_Ever          0.138
+15      HeartFailure_Ever          0.104
+10              ADHD_Ever          0.068
+14            Asthma_Ever          0.066
+8      Schizophrenia_Ever          0.059
+19    MyofascialPain_Ever          0.059
+24               HIV_Ever          0.036
+4    HallucinogenUse_Ever          0.016
+20    EatingDisorder_Ever          0.007
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Methadone               0.622
+Oxycodone               0.145
+Hydrocodone             0.098
+Tramadol                0.070
+Morphine                0.030
+Hydromorphone           0.016
+Codeine                 0.015
+Fentanyl                0.003
+Buprenorphine           0.001
+Meperidine              0.001
+Levorphanol             0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.924
+HISPANIC OR LATINO               0.056
+DECLINED TO ANSWER               0.016
+UNKNOWN BY PATIENT               0.004
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+DIVORCED                0.391
+NEVER MARRIED           0.267
+MARRIED                 0.166
+SEPARATED               0.113
+WIDOWED                 0.062
+WIDOW/WIDOWER           0.001
+COMMON-LAW              0.000
+*Missing*               0.000
+UNKNOWN                 0.000
+SINGLE                  0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.790
+Yes, Screened reports MST                  0.182
+Screened Declines to answer                0.028
+Unknown, not screened                      0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.956
+FEMALE             0.044
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.607
+BLACK OR AFRICAN AMERICAN                           0.345
+DECLINED TO ANSWER                                  0.026
+AMERICAN INDIAN OR ALASKA NATIVE                    0.007
+UNKNOWN BY PATIENT                                  0.006
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.004
+WHITE NOT OF HISP ORIG                              0.004
+ASIAN                                               0.000
+
+------------------------------------------------------------------------------------------
+-------------------- Level 1 | NEGATIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  74.640999
+5    TotalDaysSupply_Max  18.391001
+4   TotalDaysSupply_Mean  15.539000
+1              NumVisits  15.080000
+3    TotalDaysSupply_Min  12.713000
+8                MME_Max   7.547000
+7               MME_Mean   7.366000
+6                MME_Min   7.175000
+2             TotalNumRx   1.620000
+11          NumFills_Max   1.253000
+10         NumFills_Mean   1.172000
+9           NumFills_Min   1.093000
+20        NumRx_Tramadol   0.770000
+17     NumRx_Hydrocodone   0.429000
+12       NumRx_Oxycodone   0.289000
+21         NumRx_Codeine   0.122000
+22   NumRx_Hydromorphone   0.007000
+18        NumRx_Morphine   0.002000
+23   NumRx_Buprenorphine   0.001000
+14      NumRx_Meperidine   0.001000
+13        NumRx_Fentanyl   0.000000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+19      NumRx_Tapentadol   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+12          Diabetes_Ever          0.531
+17   ChronicBackPain_Ever          0.519
+16         Arthritis_Ever          0.455
+11           Obesity_Ever          0.455
+9               PTSD_Ever          0.144
+5         Depression_Ever          0.137
+13              COPD_Ever          0.124
+15      HeartFailure_Ever          0.112
+6            Anxiety_Ever          0.105
+14            Asthma_Ever          0.087
+18           PainNEC_Ever          0.050
+19    MyofascialPain_Ever          0.040
+21  FamilyDisruption_Ever          0.036
+22        TobaccoUse_Ever          0.014
+10              ADHD_Ever          0.008
+8      Schizophrenia_Ever          0.003
+0         AlcoholUse_Ever          0.002
+20    EatingDisorder_Ever          0.002
+7    BipolarDisorder_Ever          0.001
+24               HIV_Ever          0.001
+4    HallucinogenUse_Ever          0.000
+1        CannabisUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+3       StimulantUse_Ever          0.000
+23              HepC_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.333
+Tramadol                0.320
+Oxycodone               0.236
+Codeine                 0.105
+Hydromorphone           0.004
+Morphine                0.001
+Buprenorphine           0.001
+Meperidine              0.000
+Fentanyl                0.000
+Levorphanol             0.000
+Methadone               0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.876
+HISPANIC OR LATINO               0.078
+DECLINED TO ANSWER               0.025
+UNKNOWN BY PATIENT               0.021
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.866
+DIVORCED                0.059
+WIDOWED                 0.034
+NEVER MARRIED           0.031
+UNKNOWN                 0.006
+SEPARATED               0.002
+*Missing*               0.001
+SINGLE                  0.000
+WIDOW/WIDOWER           0.000
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.971
+Yes, Screened reports MST                  0.026
+Screened Declines to answer                0.003
+Unknown, not screened                      0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.866
+FEMALE             0.134
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.753
+BLACK OR AFRICAN AMERICAN                           0.154
+DECLINED TO ANSWER                                  0.044
+ASIAN                                               0.015
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.014
+UNKNOWN BY PATIENT                                  0.012
+AMERICAN INDIAN OR ALASKA NATIVE                    0.006
+WHITE NOT OF HISP ORIG                              0.002
+
+------------------------------------------------------------------------------------------
+-------------------- Level 2 | NEGATIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  68.853996
+5    TotalDaysSupply_Max  22.468000
+1              NumVisits  17.825001
+4   TotalDaysSupply_Mean  17.823999
+3    TotalDaysSupply_Min  13.298000
+8                MME_Max   7.677000
+7               MME_Mean   7.401000
+6                MME_Min   7.100000
+2             TotalNumRx   2.138000
+11          NumFills_Max   1.342000
+10         NumFills_Mean   1.215000
+9           NumFills_Min   1.097000
+20        NumRx_Tramadol   1.036000
+17     NumRx_Hydrocodone   0.581000
+12       NumRx_Oxycodone   0.339000
+21         NumRx_Codeine   0.162000
+22   NumRx_Hydromorphone   0.011000
+18        NumRx_Morphine   0.005000
+23   NumRx_Buprenorphine   0.004000
+14      NumRx_Meperidine   0.001000
+13        NumRx_Fentanyl   0.000000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+19      NumRx_Tapentadol   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.581
+12          Diabetes_Ever          0.458
+16         Arthritis_Ever          0.405
+11           Obesity_Ever          0.400
+5         Depression_Ever          0.257
+9               PTSD_Ever          0.226
+6            Anxiety_Ever          0.174
+18           PainNEC_Ever          0.162
+13              COPD_Ever          0.133
+15      HeartFailure_Ever          0.102
+14            Asthma_Ever          0.088
+19    MyofascialPain_Ever          0.052
+21  FamilyDisruption_Ever          0.045
+22        TobaccoUse_Ever          0.038
+10              ADHD_Ever          0.016
+0         AlcoholUse_Ever          0.011
+8      Schizophrenia_Ever          0.005
+7    BipolarDisorder_Ever          0.004
+20    EatingDisorder_Ever          0.003
+24               HIV_Ever          0.003
+1        CannabisUse_Ever          0.001
+3       StimulantUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+23              HepC_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.330
+Tramadol                0.308
+Oxycodone               0.246
+Codeine                 0.105
+Hydromorphone           0.006
+Morphine                0.003
+Buprenorphine           0.002
+Meperidine              0.000
+Fentanyl                0.000
+Levorphanol             0.000
+Methadone               0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.868
+HISPANIC OR LATINO               0.086
+DECLINED TO ANSWER               0.027
+UNKNOWN BY PATIENT               0.018
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.715
+DIVORCED                0.145
+NEVER MARRIED           0.066
+WIDOWED                 0.053
+SEPARATED               0.010
+UNKNOWN                 0.007
+WIDOW/WIDOWER           0.001
+*Missing*               0.001
+SINGLE                  0.001
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.940
+Yes, Screened reports MST                  0.054
+Screened Declines to answer                0.006
+Unknown, not screened                      0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.849
+FEMALE             0.151
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.695
+BLACK OR AFRICAN AMERICAN                           0.206
+DECLINED TO ANSWER                                  0.049
+ASIAN                                               0.015
+UNKNOWN BY PATIENT                                  0.013
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.013
+AMERICAN INDIAN OR ALASKA NATIVE                    0.007
+WHITE NOT OF HISP ORIG                              0.003
+
+------------------------------------------------------------------------------------------
+-------------------- Level 3 | NEGATIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  65.708000
+5    TotalDaysSupply_Max  24.768000
+4   TotalDaysSupply_Mean  18.983999
+1              NumVisits  18.836000
+3    TotalDaysSupply_Min  13.680000
+8                MME_Max   7.808000
+7               MME_Mean   7.459000
+6                MME_Min   7.068000
+2             TotalNumRx   2.712000
+11          NumFills_Max   1.388000
+10         NumFills_Mean   1.231000
+20        NumRx_Tramadol   1.198000
+9           NumFills_Min   1.100000
+17     NumRx_Hydrocodone   0.917000
+12       NumRx_Oxycodone   0.375000
+21         NumRx_Codeine   0.193000
+22   NumRx_Hydromorphone   0.013000
+18        NumRx_Morphine   0.008000
+23   NumRx_Buprenorphine   0.007000
+14      NumRx_Meperidine   0.001000
+13        NumRx_Fentanyl   0.000000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+19      NumRx_Tapentadol   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.622
+12          Diabetes_Ever          0.402
+11           Obesity_Ever          0.360
+16         Arthritis_Ever          0.345
+5         Depression_Ever          0.312
+9               PTSD_Ever          0.264
+18           PainNEC_Ever          0.232
+6            Anxiety_Ever          0.210
+13              COPD_Ever          0.136
+15      HeartFailure_Ever          0.098
+14            Asthma_Ever          0.081
+22        TobaccoUse_Ever          0.062
+19    MyofascialPain_Ever          0.058
+21  FamilyDisruption_Ever          0.050
+10              ADHD_Ever          0.022
+0         AlcoholUse_Ever          0.022
+7    BipolarDisorder_Ever          0.011
+8      Schizophrenia_Ever          0.006
+24               HIV_Ever          0.004
+20    EatingDisorder_Ever          0.003
+1        CannabisUse_Ever          0.003
+3       StimulantUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+23              HepC_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.337
+Tramadol                0.306
+Oxycodone               0.245
+Codeine                 0.099
+Hydromorphone           0.006
+Morphine                0.004
+Buprenorphine           0.003
+Meperidine              0.000
+Fentanyl                0.000
+Methadone               0.000
+Levorphanol             0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.864
+HISPANIC OR LATINO               0.088
+DECLINED TO ANSWER               0.030
+UNKNOWN BY PATIENT               0.018
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.638
+DIVORCED                0.190
+NEVER MARRIED           0.097
+WIDOWED                 0.043
+SEPARATED               0.020
+UNKNOWN                 0.006
+WIDOW/WIDOWER           0.002
+*Missing*               0.002
+SINGLE                  0.001
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.922
+Yes, Screened reports MST                  0.070
+Screened Declines to answer                0.007
+Unknown, not screened                      0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.849
+FEMALE             0.151
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.681
+BLACK OR AFRICAN AMERICAN                           0.218
+DECLINED TO ANSWER                                  0.053
+UNKNOWN BY PATIENT                                  0.014
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.012
+ASIAN                                               0.011
+AMERICAN INDIAN OR ALASKA NATIVE                    0.009
+WHITE NOT OF HISP ORIG                              0.003
+
+------------------------------------------------------------------------------------------
+-------------------- Level 4 | NEGATIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  64.102997
+5    TotalDaysSupply_Max  26.941999
+1              NumVisits  20.459999
+4   TotalDaysSupply_Mean  20.108999
+3    TotalDaysSupply_Min  13.946000
+8                MME_Max   7.904000
+7               MME_Mean   7.473000
+6                MME_Min   7.001000
+2             TotalNumRx   3.741000
+17     NumRx_Hydrocodone   1.753000
+11          NumFills_Max   1.431000
+20        NumRx_Tramadol   1.276000
+10         NumFills_Mean   1.247000
+9           NumFills_Min   1.102000
+12       NumRx_Oxycodone   0.430000
+21         NumRx_Codeine   0.241000
+22   NumRx_Hydromorphone   0.017000
+23   NumRx_Buprenorphine   0.011000
+18        NumRx_Morphine   0.011000
+14      NumRx_Meperidine   0.002000
+13        NumRx_Fentanyl   0.000000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+19      NumRx_Tapentadol   0.000000
+24       NumRx_Methadone   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.634
+5         Depression_Ever          0.377
+12          Diabetes_Ever          0.369
+16         Arthritis_Ever          0.330
+11           Obesity_Ever          0.310
+9               PTSD_Ever          0.301
+18           PainNEC_Ever          0.294
+6            Anxiety_Ever          0.244
+13              COPD_Ever          0.149
+15      HeartFailure_Ever          0.096
+22        TobaccoUse_Ever          0.092
+14            Asthma_Ever          0.079
+19    MyofascialPain_Ever          0.062
+21  FamilyDisruption_Ever          0.056
+0         AlcoholUse_Ever          0.044
+10              ADHD_Ever          0.026
+7    BipolarDisorder_Ever          0.018
+1        CannabisUse_Ever          0.008
+8      Schizophrenia_Ever          0.007
+24               HIV_Ever          0.006
+20    EatingDisorder_Ever          0.004
+23              HepC_Ever          0.001
+3       StimulantUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.352
+Tramadol                0.289
+Oxycodone               0.248
+Codeine                 0.094
+Hydromorphone           0.008
+Morphine                0.005
+Buprenorphine           0.003
+Meperidine              0.000
+Fentanyl                0.000
+Methadone               0.000
+Levorphanol             0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.870
+HISPANIC OR LATINO               0.086
+DECLINED TO ANSWER               0.029
+UNKNOWN BY PATIENT               0.016
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.562
+DIVORCED                0.235
+NEVER MARRIED           0.122
+WIDOWED                 0.041
+SEPARATED               0.028
+UNKNOWN                 0.007
+WIDOW/WIDOWER           0.002
+*Missing*               0.002
+SINGLE                  0.001
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.907
+Yes, Screened reports MST                  0.085
+Screened Declines to answer                0.007
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.853
+FEMALE             0.147
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.691
+BLACK OR AFRICAN AMERICAN                           0.212
+DECLINED TO ANSWER                                  0.050
+UNKNOWN BY PATIENT                                  0.013
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.011
+ASIAN                                               0.009
+AMERICAN INDIAN OR ALASKA NATIVE                    0.009
+WHITE NOT OF HISP ORIG                              0.004
+
+------------------------------------------------------------------------------------------
+-------------------- Level 5 | NEGATIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  63.077999
+5    TotalDaysSupply_Max  27.514000
+1              NumVisits  21.816999
+4   TotalDaysSupply_Mean  20.011000
+3    TotalDaysSupply_Min  13.533000
+8                MME_Max   8.009000
+7               MME_Mean   7.480000
+6                MME_Min   6.916000
+2             TotalNumRx   5.073000
+17     NumRx_Hydrocodone   2.972000
+11          NumFills_Max   1.426000
+20        NumRx_Tramadol   1.237000
+10         NumFills_Mean   1.227000
+9           NumFills_Min   1.087000
+12       NumRx_Oxycodone   0.511000
+21         NumRx_Codeine   0.292000
+23   NumRx_Buprenorphine   0.021000
+22   NumRx_Hydromorphone   0.020000
+18        NumRx_Morphine   0.017000
+24       NumRx_Methadone   0.002000
+14      NumRx_Meperidine   0.002000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+13        NumRx_Fentanyl   0.000000
+19      NumRx_Tapentadol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.646
+5         Depression_Ever          0.402
+12          Diabetes_Ever          0.353
+18           PainNEC_Ever          0.326
+9               PTSD_Ever          0.318
+16         Arthritis_Ever          0.302
+11           Obesity_Ever          0.266
+6            Anxiety_Ever          0.264
+13              COPD_Ever          0.159
+22        TobaccoUse_Ever          0.123
+15      HeartFailure_Ever          0.097
+0         AlcoholUse_Ever          0.074
+14            Asthma_Ever          0.074
+19    MyofascialPain_Ever          0.065
+21  FamilyDisruption_Ever          0.060
+10              ADHD_Ever          0.030
+7    BipolarDisorder_Ever          0.029
+1        CannabisUse_Ever          0.016
+24               HIV_Ever          0.009
+8      Schizophrenia_Ever          0.008
+20    EatingDisorder_Ever          0.004
+23              HepC_Ever          0.001
+3       StimulantUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.383
+Tramadol                0.262
+Oxycodone               0.244
+Codeine                 0.089
+Hydromorphone           0.008
+Morphine                0.007
+Buprenorphine           0.005
+Meperidine              0.000
+Methadone               0.000
+Fentanyl                0.000
+Levorphanol             0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.878
+HISPANIC OR LATINO               0.080
+DECLINED TO ANSWER               0.028
+UNKNOWN BY PATIENT               0.014
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.470
+DIVORCED                0.291
+NEVER MARRIED           0.149
+WIDOWED                 0.043
+SEPARATED               0.037
+UNKNOWN                 0.005
+WIDOW/WIDOWER           0.003
+*Missing*               0.002
+SINGLE                  0.001
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.903
+Yes, Screened reports MST                  0.086
+Screened Declines to answer                0.010
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.877
+FEMALE             0.123
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.696
+BLACK OR AFRICAN AMERICAN                           0.213
+DECLINED TO ANSWER                                  0.047
+UNKNOWN BY PATIENT                                  0.013
+AMERICAN INDIAN OR ALASKA NATIVE                    0.010
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.009
+ASIAN                                               0.007
+WHITE NOT OF HISP ORIG                              0.004
+
+------------------------------------------------------------------------------------------
+-------------------- Level 6 | NEGATIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  62.695000
+5    TotalDaysSupply_Max  29.319000
+1              NumVisits  23.209000
+4   TotalDaysSupply_Mean  21.028999
+3    TotalDaysSupply_Min  13.969000
+8                MME_Max   8.309000
+7               MME_Mean   7.659000
+2             TotalNumRx   7.099000
+6                MME_Min   6.985000
+17     NumRx_Hydrocodone   4.635000
+11          NumFills_Max   1.434000
+20        NumRx_Tramadol   1.267000
+10         NumFills_Mean   1.216000
+9           NumFills_Min   1.077000
+12       NumRx_Oxycodone   0.774000
+21         NumRx_Codeine   0.289000
+18        NumRx_Morphine   0.051000
+23   NumRx_Buprenorphine   0.040000
+22   NumRx_Hydromorphone   0.028000
+24       NumRx_Methadone   0.007000
+13        NumRx_Fentanyl   0.005000
+14      NumRx_Meperidine   0.002000
+15     NumRx_Levorphanol   0.000000
+16     NumRx_Oxymorphone   0.000000
+19      NumRx_Tapentadol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.659
+5         Depression_Ever          0.429
+18           PainNEC_Ever          0.366
+9               PTSD_Ever          0.334
+12          Diabetes_Ever          0.328
+6            Anxiety_Ever          0.293
+16         Arthritis_Ever          0.285
+11           Obesity_Ever          0.249
+13              COPD_Ever          0.182
+22        TobaccoUse_Ever          0.164
+0         AlcoholUse_Ever          0.115
+15      HeartFailure_Ever          0.096
+14            Asthma_Ever          0.070
+21  FamilyDisruption_Ever          0.064
+19    MyofascialPain_Ever          0.064
+7    BipolarDisorder_Ever          0.043
+10              ADHD_Ever          0.035
+1        CannabisUse_Ever          0.030
+24               HIV_Ever          0.012
+8      Schizophrenia_Ever          0.010
+23              HepC_Ever          0.005
+20    EatingDisorder_Ever          0.004
+3       StimulantUse_Ever          0.000
+4    HallucinogenUse_Ever          0.000
+2         CocaineUse_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.404
+Tramadol                0.246
+Oxycodone               0.243
+Codeine                 0.080
+Morphine                0.011
+Hydromorphone           0.010
+Buprenorphine           0.006
+Meperidine              0.001
+Fentanyl                0.000
+Tapentadol              0.000
+Methadone               0.000
+Levorphanol             0.000
+Oxymorphone             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.885
+HISPANIC OR LATINO               0.071
+DECLINED TO ANSWER               0.030
+UNKNOWN BY PATIENT               0.013
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.408
+DIVORCED                0.316
+NEVER MARRIED           0.167
+SEPARATED               0.057
+WIDOWED                 0.043
+UNKNOWN                 0.004
+WIDOW/WIDOWER           0.003
+SINGLE                  0.001
+*Missing*               0.001
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.902
+Yes, Screened reports MST                  0.087
+Screened Declines to answer                0.010
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.893
+FEMALE             0.107
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.712
+BLACK OR AFRICAN AMERICAN                           0.199
+DECLINED TO ANSWER                                  0.050
+UNKNOWN BY PATIENT                                  0.013
+AMERICAN INDIAN OR ALASKA NATIVE                    0.010
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.008
+ASIAN                                               0.006
+WHITE NOT OF HISP ORIG                              0.003
+
+------------------------------------------------------------------------------------------
+-------------------- Level 7 | NEGATIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  62.474998
+5    TotalDaysSupply_Max  31.934999
+1              NumVisits  27.107000
+4   TotalDaysSupply_Mean  22.025999
+3    TotalDaysSupply_Min  14.034000
+2             TotalNumRx   9.932000
+8                MME_Max   8.812000
+7               MME_Mean   7.907000
+6                MME_Min   7.008000
+17     NumRx_Hydrocodone   6.169000
+12       NumRx_Oxycodone   1.742000
+11          NumFills_Max   1.468000
+20        NumRx_Tramadol   1.367000
+10         NumFills_Mean   1.208000
+9           NumFills_Min   1.072000
+21         NumRx_Codeine   0.326000
+18        NumRx_Morphine   0.195000
+23   NumRx_Buprenorphine   0.067000
+22   NumRx_Hydromorphone   0.038000
+13        NumRx_Fentanyl   0.019000
+24       NumRx_Methadone   0.004000
+14      NumRx_Meperidine   0.003000
+19      NumRx_Tapentadol   0.001000
+16     NumRx_Oxymorphone   0.000000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.675
+5         Depression_Ever          0.475
+18           PainNEC_Ever          0.429
+9               PTSD_Ever          0.365
+12          Diabetes_Ever          0.323
+6            Anxiety_Ever          0.322
+16         Arthritis_Ever          0.292
+11           Obesity_Ever          0.250
+22        TobaccoUse_Ever          0.236
+13              COPD_Ever          0.203
+0         AlcoholUse_Ever          0.185
+15      HeartFailure_Ever          0.106
+21  FamilyDisruption_Ever          0.074
+19    MyofascialPain_Ever          0.071
+14            Asthma_Ever          0.068
+7    BipolarDisorder_Ever          0.065
+1        CannabisUse_Ever          0.056
+10              ADHD_Ever          0.035
+23              HepC_Ever          0.016
+8      Schizophrenia_Ever          0.012
+24               HIV_Ever          0.010
+20    EatingDisorder_Ever          0.004
+2         CocaineUse_Ever          0.001
+3       StimulantUse_Ever          0.001
+4    HallucinogenUse_Ever          0.000
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.421
+Oxycodone               0.254
+Tramadol                0.219
+Codeine                 0.072
+Morphine                0.016
+Hydromorphone           0.010
+Buprenorphine           0.007
+Fentanyl                0.001
+Meperidine              0.001
+Tapentadol              0.000
+Methadone               0.000
+Oxymorphone             0.000
+Levorphanol             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.897
+HISPANIC OR LATINO               0.064
+DECLINED TO ANSWER               0.026
+UNKNOWN BY PATIENT               0.013
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.373
+DIVORCED                0.341
+NEVER MARRIED           0.173
+SEPARATED               0.060
+WIDOWED                 0.044
+UNKNOWN                 0.004
+WIDOW/WIDOWER           0.003
+SINGLE                  0.001
+*Missing*               0.001
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.887
+Yes, Screened reports MST                  0.098
+Screened Declines to answer                0.014
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.901
+FEMALE             0.099
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.727
+BLACK OR AFRICAN AMERICAN                           0.190
+DECLINED TO ANSWER                                  0.044
+UNKNOWN BY PATIENT                                  0.012
+AMERICAN INDIAN OR ALASKA NATIVE                    0.009
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.008
+WHITE NOT OF HISP ORIG                              0.005
+ASIAN                                               0.005
+
+------------------------------------------------------------------------------------------
+-------------------- Level 8 | NEGATIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  62.882000
+1              NumVisits  33.027000
+5    TotalDaysSupply_Max  33.019001
+4   TotalDaysSupply_Mean  22.403999
+2             TotalNumRx  14.348000
+3    TotalDaysSupply_Min  13.582000
+8                MME_Max  10.242000
+7               MME_Mean   8.699000
+6                MME_Min   7.325000
+17     NumRx_Hydrocodone   7.069000
+12       NumRx_Oxycodone   4.321000
+11          NumFills_Max   1.447000
+20        NumRx_Tramadol   1.282000
+10         NumFills_Mean   1.170000
+9           NumFills_Min   1.051000
+18        NumRx_Morphine   1.016000
+21         NumRx_Codeine   0.315000
+23   NumRx_Buprenorphine   0.128000
+13        NumRx_Fentanyl   0.072000
+22   NumRx_Hydromorphone   0.069000
+24       NumRx_Methadone   0.057000
+19      NumRx_Tapentadol   0.013000
+14      NumRx_Meperidine   0.005000
+16     NumRx_Oxymorphone   0.001000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.705
+5         Depression_Ever          0.517
+18           PainNEC_Ever          0.498
+9               PTSD_Ever          0.387
+6            Anxiety_Ever          0.354
+12          Diabetes_Ever          0.324
+16         Arthritis_Ever          0.306
+22        TobaccoUse_Ever          0.300
+0         AlcoholUse_Ever          0.288
+11           Obesity_Ever          0.263
+13              COPD_Ever          0.236
+15      HeartFailure_Ever          0.120
+1        CannabisUse_Ever          0.099
+7    BipolarDisorder_Ever          0.091
+21  FamilyDisruption_Ever          0.084
+19    MyofascialPain_Ever          0.081
+14            Asthma_Ever          0.072
+23              HepC_Ever          0.051
+10              ADHD_Ever          0.038
+8      Schizophrenia_Ever          0.014
+2         CocaineUse_Ever          0.011
+24               HIV_Ever          0.011
+20    EatingDisorder_Ever          0.005
+3       StimulantUse_Ever          0.004
+4    HallucinogenUse_Ever          0.001
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Hydrocodone             0.390
+Oxycodone               0.305
+Tramadol                0.185
+Codeine                 0.058
+Morphine                0.035
+Hydromorphone           0.013
+Buprenorphine           0.008
+Fentanyl                0.004
+Methadone               0.001
+Meperidine              0.001
+Tapentadol              0.001
+Oxymorphone             0.000
+Levorphanol             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.901
+HISPANIC OR LATINO               0.059
+DECLINED TO ANSWER               0.028
+UNKNOWN BY PATIENT               0.012
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+MARRIED                 0.363
+DIVORCED                0.355
+NEVER MARRIED           0.169
+SEPARATED               0.064
+WIDOWED                 0.042
+WIDOW/WIDOWER           0.003
+UNKNOWN                 0.003
+SINGLE                  0.001
+*Missing*               0.001
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.879
+Yes, Screened reports MST                  0.103
+Screened Declines to answer                0.017
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.909
+FEMALE             0.091
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.742
+BLACK OR AFRICAN AMERICAN                           0.177
+DECLINED TO ANSWER                                  0.043
+UNKNOWN BY PATIENT                                  0.013
+AMERICAN INDIAN OR ALASKA NATIVE                    0.011
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.007
+WHITE NOT OF HISP ORIG                              0.004
+ASIAN                                               0.003
+
+------------------------------------------------------------------------------------------
+-------------------- Level 9 | NEGATIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  64.089996
+1              NumVisits  40.771999
+5    TotalDaysSupply_Max  34.021999
+4   TotalDaysSupply_Mean  22.726999
+2             TotalNumRx  21.214001
+8                MME_Max  15.325000
+3    TotalDaysSupply_Min  12.965000
+7               MME_Mean  11.277000
+6                MME_Min   8.050000
+12       NumRx_Oxycodone   7.900000
+17     NumRx_Hydrocodone   6.367000
+18        NumRx_Morphine   4.096000
+11          NumFills_Max   1.438000
+20        NumRx_Tramadol   1.153000
+10         NumFills_Mean   1.133000
+9           NumFills_Min   1.036000
+24       NumRx_Methadone   0.606000
+13        NumRx_Fentanyl   0.324000
+21         NumRx_Codeine   0.281000
+23   NumRx_Buprenorphine   0.270000
+22   NumRx_Hydromorphone   0.171000
+19      NumRx_Tapentadol   0.039000
+16     NumRx_Oxymorphone   0.004000
+14      NumRx_Meperidine   0.003000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.733
+18           PainNEC_Ever          0.583
+5         Depression_Ever          0.557
+9               PTSD_Ever          0.396
+6            Anxiety_Ever          0.378
+0         AlcoholUse_Ever          0.356
+22        TobaccoUse_Ever          0.355
+12          Diabetes_Ever          0.346
+16         Arthritis_Ever          0.329
+13              COPD_Ever          0.277
+11           Obesity_Ever          0.273
+1        CannabisUse_Ever          0.157
+15      HeartFailure_Ever          0.135
+23              HepC_Ever          0.122
+7    BipolarDisorder_Ever          0.104
+21  FamilyDisruption_Ever          0.100
+2         CocaineUse_Ever          0.089
+19    MyofascialPain_Ever          0.088
+14            Asthma_Ever          0.071
+10              ADHD_Ever          0.034
+3       StimulantUse_Ever          0.030
+8      Schizophrenia_Ever          0.020
+24               HIV_Ever          0.017
+20    EatingDisorder_Ever          0.005
+4    HallucinogenUse_Ever          0.001
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Oxycodone               0.335
+Hydrocodone             0.314
+Tramadol                0.152
+Morphine                0.101
+Codeine                 0.053
+Methadone               0.014
+Hydromorphone           0.013
+Fentanyl                0.010
+Buprenorphine           0.007
+Tapentadol              0.001
+Meperidine              0.000
+Oxymorphone             0.000
+Levorphanol             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.906
+HISPANIC OR LATINO               0.054
+DECLINED TO ANSWER               0.027
+UNKNOWN BY PATIENT               0.013
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+DIVORCED                0.371
+MARRIED                 0.344
+NEVER MARRIED           0.166
+SEPARATED               0.068
+WIDOWED                 0.045
+WIDOW/WIDOWER           0.003
+UNKNOWN                 0.002
+SINGLE                  0.001
+*Missing*               0.000
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.883
+Yes, Screened reports MST                  0.100
+Screened Declines to answer                0.016
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.918
+FEMALE             0.082
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.710
+BLACK OR AFRICAN AMERICAN                           0.211
+DECLINED TO ANSWER                                  0.043
+AMERICAN INDIAN OR ALASKA NATIVE                    0.011
+UNKNOWN BY PATIENT                                  0.011
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.007
+WHITE NOT OF HISP ORIG                              0.005
+ASIAN                                               0.003
+
+------------------------------------------------------------------------------------------
+-------------------- Level 10 | NEGATIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+0                    Age  63.916000
+1              NumVisits  54.216999
+5    TotalDaysSupply_Max  33.158001
+2             TotalNumRx  23.982000
+4   TotalDaysSupply_Mean  21.879999
+8                MME_Max  19.767000
+7               MME_Mean  13.388000
+3    TotalDaysSupply_Min  10.691000
+12       NumRx_Oxycodone   9.021000
+6                MME_Min   8.416000
+18        NumRx_Morphine   5.411000
+17     NumRx_Hydrocodone   5.339000
+24       NumRx_Methadone   1.691000
+11          NumFills_Max   1.415000
+10         NumFills_Mean   1.114000
+9           NumFills_Min   1.033000
+20        NumRx_Tramadol   1.024000
+13        NumRx_Fentanyl   0.422000
+23   NumRx_Buprenorphine   0.377000
+22   NumRx_Hydromorphone   0.333000
+21         NumRx_Codeine   0.305000
+19      NumRx_Tapentadol   0.049000
+16     NumRx_Oxymorphone   0.006000
+14      NumRx_Meperidine   0.005000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.762
+18           PainNEC_Ever          0.675
+5         Depression_Ever          0.650
+22        TobaccoUse_Ever          0.483
+0         AlcoholUse_Ever          0.472
+6            Anxiety_Ever          0.450
+9               PTSD_Ever          0.440
+12          Diabetes_Ever          0.358
+16         Arthritis_Ever          0.352
+13              COPD_Ever          0.334
+11           Obesity_Ever          0.277
+1        CannabisUse_Ever          0.260
+2         CocaineUse_Ever          0.233
+23              HepC_Ever          0.186
+15      HeartFailure_Ever          0.163
+7    BipolarDisorder_Ever          0.144
+3       StimulantUse_Ever          0.127
+21  FamilyDisruption_Ever          0.125
+19    MyofascialPain_Ever          0.097
+14            Asthma_Ever          0.084
+10              ADHD_Ever          0.038
+8      Schizophrenia_Ever          0.030
+24               HIV_Ever          0.024
+20    EatingDisorder_Ever          0.006
+4    HallucinogenUse_Ever          0.005
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Oxycodone               0.333
+Hydrocodone             0.280
+Tramadol                0.142
+Morphine                0.115
+Codeine                 0.050
+Methadone               0.046
+Hydromorphone           0.018
+Fentanyl                0.010
+Buprenorphine           0.005
+Tapentadol              0.000
+Oxymorphone             0.000
+Meperidine              0.000
+Levorphanol             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.910
+HISPANIC OR LATINO               0.053
+DECLINED TO ANSWER               0.027
+UNKNOWN BY PATIENT               0.010
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+DIVORCED                0.398
+MARRIED                 0.294
+NEVER MARRIED           0.175
+SEPARATED               0.082
+WIDOWED                 0.045
+WIDOW/WIDOWER           0.004
+UNKNOWN                 0.001
+SINGLE                  0.000
+*Missing*               0.000
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.852
+Yes, Screened reports MST                  0.126
+Screened Declines to answer                0.020
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.913
+FEMALE             0.087
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.678
+BLACK OR AFRICAN AMERICAN                           0.249
+DECLINED TO ANSWER                                  0.040
+UNKNOWN BY PATIENT                                  0.011
+AMERICAN INDIAN OR ALASKA NATIVE                    0.009
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.006
+WHITE NOT OF HISP ORIG                              0.004
+ASIAN                                               0.002
+
+------------------------------------------------------------------------------------------
+-------------------- Level 11 | NEGATIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+1              NumVisits  75.112000
+0                    Age  62.417000
+5    TotalDaysSupply_Max  32.512001
+2             TotalNumRx  22.753000
+8                MME_Max  21.850000
+4   TotalDaysSupply_Mean  20.190001
+7               MME_Mean  14.624000
+6                MME_Min   9.202000
+12       NumRx_Oxycodone   9.184000
+3    TotalDaysSupply_Min   8.592000
+17     NumRx_Hydrocodone   4.039000
+18        NumRx_Morphine   4.020000
+24       NumRx_Methadone   2.784000
+11          NumFills_Max   1.433000
+20        NumRx_Tramadol   1.151000
+10         NumFills_Mean   1.103000
+9           NumFills_Min   1.024000
+13        NumRx_Fentanyl   0.532000
+22   NumRx_Hydromorphone   0.409000
+23   NumRx_Buprenorphine   0.315000
+21         NumRx_Codeine   0.267000
+19      NumRx_Tapentadol   0.041000
+16     NumRx_Oxymorphone   0.008000
+14      NumRx_Meperidine   0.004000
+15     NumRx_Levorphanol   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+17   ChronicBackPain_Ever          0.763
+5         Depression_Ever          0.734
+18           PainNEC_Ever          0.714
+0         AlcoholUse_Ever          0.642
+22        TobaccoUse_Ever          0.619
+6            Anxiety_Ever          0.543
+9               PTSD_Ever          0.524
+2         CocaineUse_Ever          0.415
+1        CannabisUse_Ever          0.408
+13              COPD_Ever          0.365
+16         Arthritis_Ever          0.339
+12          Diabetes_Ever          0.335
+3       StimulantUse_Ever          0.322
+23              HepC_Ever          0.273
+11           Obesity_Ever          0.272
+7    BipolarDisorder_Ever          0.239
+15      HeartFailure_Ever          0.171
+21  FamilyDisruption_Ever          0.160
+19    MyofascialPain_Ever          0.103
+14            Asthma_Ever          0.093
+10              ADHD_Ever          0.057
+8      Schizophrenia_Ever          0.054
+24               HIV_Ever          0.034
+4    HallucinogenUse_Ever          0.011
+20    EatingDisorder_Ever          0.006
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Oxycodone               0.324
+Hydrocodone             0.248
+Tramadol                0.167
+Morphine                0.092
+Methadone               0.089
+Codeine                 0.054
+Hydromorphone           0.015
+Fentanyl                0.006
+Buprenorphine           0.003
+Tapentadol              0.001
+Oxymorphone             0.000
+Meperidine              0.000
+Levorphanol             0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.907
+HISPANIC OR LATINO               0.055
+DECLINED TO ANSWER               0.029
+UNKNOWN BY PATIENT               0.009
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+DIVORCED                0.427
+MARRIED                 0.220
+NEVER MARRIED           0.203
+SEPARATED               0.100
+WIDOWED                 0.045
+WIDOW/WIDOWER           0.003
+UNKNOWN                 0.001
+SINGLE                  0.000
+*Missing*               0.000
+COMMON-LAW              0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.795
+Yes, Screened reports MST                  0.176
+Screened Declines to answer                0.028
+Unknown, not screened                      0.001
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.929
+FEMALE             0.071
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.693
+BLACK OR AFRICAN AMERICAN                           0.237
+DECLINED TO ANSWER                                  0.039
+AMERICAN INDIAN OR ALASKA NATIVE                    0.011
+UNKNOWN BY PATIENT                                  0.010
+WHITE NOT OF HISP ORIG                              0.005
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.004
+ASIAN                                               0.001
+
+------------------------------------------------------------------------------------------
+-------------------- Level 12 | NEGATIVES
+------------------------------------------------------------------------------------------
+
+Numeric summary:
+                 Feature       mean
+1              NumVisits  88.249001
+0                    Age  61.028999
+5    TotalDaysSupply_Max  50.888000
+4   TotalDaysSupply_Mean  35.546001
+8                MME_Max  33.208000
+7               MME_Mean  27.070999
+3    TotalDaysSupply_Min  20.754999
+6                MME_Min  20.715000
+2             TotalNumRx  18.486000
+24       NumRx_Methadone   7.588000
+12       NumRx_Oxycodone   5.256000
+17     NumRx_Hydrocodone   1.920000
+18        NumRx_Morphine   1.704000
+11          NumFills_Max   1.385000
+10         NumFills_Mean   1.077000
+9           NumFills_Min   1.015000
+20        NumRx_Tramadol   0.961000
+22   NumRx_Hydromorphone   0.511000
+13        NumRx_Fentanyl   0.251000
+23   NumRx_Buprenorphine   0.155000
+21         NumRx_Codeine   0.087000
+19      NumRx_Tapentadol   0.035000
+16     NumRx_Oxymorphone   0.017000
+15     NumRx_Levorphanol   0.000000
+14      NumRx_Meperidine   0.000000
+
+Binary summary:
+                  Feature  proportion_1s
+22        TobaccoUse_Ever          0.698
+5         Depression_Ever          0.671
+17   ChronicBackPain_Ever          0.646
+0         AlcoholUse_Ever          0.630
+18           PainNEC_Ever          0.598
+9               PTSD_Ever          0.541
+6            Anxiety_Ever          0.515
+2         CocaineUse_Ever          0.512
+23              HepC_Ever          0.465
+1        CannabisUse_Ever          0.456
+3       StimulantUse_Ever          0.400
+13              COPD_Ever          0.305
+12          Diabetes_Ever          0.271
+7    BipolarDisorder_Ever          0.234
+16         Arthritis_Ever          0.233
+11           Obesity_Ever          0.177
+21  FamilyDisruption_Ever          0.151
+15      HeartFailure_Ever          0.107
+24               HIV_Ever          0.075
+10              ADHD_Ever          0.066
+19    MyofascialPain_Ever          0.056
+8      Schizophrenia_Ever          0.049
+14            Asthma_Ever          0.036
+4    HallucinogenUse_Ever          0.012
+20    EatingDisorder_Ever          0.003
+
+Categorical summary
+
+IndexType
+               avg_proportion
+IndexType                    
+Methadone               0.450
+Oxycodone               0.238
+Hydrocodone             0.132
+Tramadol                0.104
+Morphine                0.043
+Codeine                 0.017
+Hydromorphone           0.008
+Buprenorphine           0.008
+Fentanyl                0.000
+Levorphanol             0.000
+Meperidine              0.000
+Oxymorphone             0.000
+Tapentadol              0.000
+
+Ethnicity
+                        avg_proportion
+Ethnicity                             
+NOT HISPANIC OR LATINO           0.893
+HISPANIC OR LATINO               0.076
+DECLINED TO ANSWER               0.018
+UNKNOWN BY PATIENT               0.012
+
+MaritalStatus
+               avg_proportion
+MaritalStatus                
+DIVORCED                0.354
+NEVER MARRIED           0.274
+MARRIED                 0.189
+SEPARATED               0.129
+WIDOWED                 0.049
+WIDOW/WIDOWER           0.004
+*Missing*               0.000
+COMMON-LAW              0.000
+UNKNOWN                 0.000
+SINGLE                  0.000
+
+MilitarySexualTrauma
+                                  avg_proportion
+MilitarySexualTrauma                            
+No, Screened does not report MST           0.766
+Yes, Screened reports MST                  0.181
+Screened Declines to answer                0.053
+Unknown, not screened                      0.000
+
+BirthSex
+          avg_proportion
+BirthSex                
+MALE               0.959
+FEMALE             0.041
+
+Race
+                                           avg_proportion
+Race                                                     
+WHITE                                               0.656
+BLACK OR AFRICAN AMERICAN                           0.285
+DECLINED TO ANSWER                                  0.031
+UNKNOWN BY PATIENT                                  0.015
+AMERICAN INDIAN OR ALASKA NATIVE                    0.008
+WHITE NOT OF HISP ORIG                              0.003
+NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER           0.002
+ASIAN                                               0.000
+Job finished on Sat Nov  7 05:54:41 AM EST 2026

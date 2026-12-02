@@ -1,0 +1,96 @@
+Job started on Sat Nov  7 06:17:47 AM EST 2026
+
+Loading data from DuckDB...
+Loaded 1,676,981 patients.
+Feature matrix: 1,676,981 rows x 56 columns
+Raw  imbalance: 21,781 positives and 1,655,200 negatives => 1.299%
+Fold imbalance: 21,781 positives and 1,655,200 negatives => 1.299%
+
+----------------- Fold 1/1 -----------------
+
+Data shapes: train = (1173886, 56) | validation = (251547, 56) | test = (251548, 56)
+
+Evaluation without threshold testing: 
+[Test] | Acc = 0.9871 | Bal acc = 0.5150 | Prec = 0.5593 | Recall = 0.0303 | F1 = 0.0575 | F-Beta = 0.0374 | AUC ROC = 0.8725 | AUC PR = 0.1628
+
+Best threshold on validation: 0.06 (F-Beta = 0.3065)
+[Test (threshold tuned via F-Beta)] | Acc = 0.9514 | Bal acc = 0.7046 | Prec = 0.1237 | Recall = 0.4512 | F1 = 0.1941 | F-Beta = 0.2950 | AUC ROC = 0.8725 | AUC PR = 0.1628
+
+Feature Importances:
+CocaineUse_Ever         0.1724
+StimulantUse_Ever       0.1130
+MME_Max                 0.0809
+AlcoholUse_Ever         0.0780
+HepC_Ever               0.0501
+CannabisUse_Ever        0.0363
+NumRx_Methadone         0.0281
+TobaccoUse_Ever         0.0269
+MME_Mean                0.0238
+PainNEC_Ever            0.0224
+TotalNumRx              0.0165
+BipolarDisorder_Ever    0.0161
+IndexType               0.0153
+NumRx_Oxycodone         0.0152
+MaritalStatus           0.0150
+MME_Min                 0.0148
+Depression_Ever         0.0134
+NumRx_Morphine          0.0121
+BirthSex                0.0118
+Obesity_Ever            0.0109
+TotalDaysSupply_Min     0.0097
+MilitarySexualTrauma    0.0093
+Race                    0.0088
+Age                     0.0087
+Schizophrenia_Ever      0.0085
+Anxiety_Ever            0.0083
+TotalDaysSupply_Mean    0.0082
+Arthritis_Ever          0.0080
+NumRx_Hydromorphone     0.0079
+NumVisits               0.0075
+dtype: float32
+
+----------------- Average performance across all 1 folds -----------------
+Fold                 1.000000
+Accuracy             0.951353
+Balanced accuracy    0.704557
+Precision            0.123678
+Recall               0.451178
+F1                   0.194139
+F-Beta               0.294965
+AUC_ROC              0.872514
+AUC_PR               0.162825
+dtype: float64
+
+---------- Average feature importance across all 1 folds ----------
+CocaineUse_Ever         0.1724
+StimulantUse_Ever       0.1130
+MME_Max                 0.0809
+AlcoholUse_Ever         0.0780
+HepC_Ever               0.0501
+CannabisUse_Ever        0.0363
+NumRx_Methadone         0.0281
+TobaccoUse_Ever         0.0269
+MME_Mean                0.0238
+PainNEC_Ever            0.0224
+TotalNumRx              0.0165
+BipolarDisorder_Ever    0.0161
+IndexType               0.0153
+NumRx_Oxycodone         0.0152
+MaritalStatus           0.0150
+MME_Min                 0.0148
+Depression_Ever         0.0134
+NumRx_Morphine          0.0121
+BirthSex                0.0118
+Obesity_Ever            0.0109
+TotalDaysSupply_Min     0.0097
+MilitarySexualTrauma    0.0093
+Race                    0.0088
+Age                     0.0087
+Schizophrenia_Ever      0.0085
+Anxiety_Ever            0.0083
+TotalDaysSupply_Mean    0.0082
+Arthritis_Ever          0.0080
+NumRx_Hydromorphone     0.0079
+NumVisits               0.0075
+Name: mean_importance, dtype: float64
+Job finished on Sat Nov  7 06:18:29 AM EST 2026

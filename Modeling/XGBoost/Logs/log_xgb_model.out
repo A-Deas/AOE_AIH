@@ -1,0 +1,440 @@
+Job started on Sat Nov  7 04:06:55 AM EST 2026
+
+Loading data from DuckDB...
+Loaded 1,676,981 patients.
+Feature matrix: 1,676,981 rows x 56 columns
+Raw  imbalance: 21,781 positives and 1,655,200 negatives => 1.299%
+Fold imbalance: 21,781 positives and 183,912 negatives => 10.589%
+
+----------------- Fold 1/9 -----------------
+
+Data shapes: train = (143985, 56) | validation = (30854, 56) | test = (30854, 56)
+
+Evaluation without threshold testing: 
+[Test] | Acc = 0.9092 | Bal acc = 0.6463 | Prec = 0.6468 | Recall = 0.3128 | F1 = 0.4217 | F-Beta = 0.3489 | AUC ROC = 0.8706 | AUC PR = 0.5279
+
+Best threshold on validation: 0.12 (F-Beta = 0.6138)
+[Test (threshold tuned via F-Beta)] | Acc = 0.8156 | Bal acc = 0.7923 | Prec = 0.3364 | Recall = 0.7628 | F1 = 0.4669 | F-Beta = 0.6085 | AUC ROC = 0.8706 | AUC PR = 0.5279
+
+Feature Importances:
+CocaineUse_Ever         0.1824
+StimulantUse_Ever       0.1204
+AlcoholUse_Ever         0.1069
+MME_Max                 0.0846
+HepC_Ever               0.0656
+CannabisUse_Ever        0.0650
+TobaccoUse_Ever         0.0313
+MME_Mean                0.0229
+PainNEC_Ever            0.0180
+BipolarDisorder_Ever    0.0175
+NumRx_Methadone         0.0159
+MaritalStatus           0.0139
+NumRx_Oxycodone         0.0137
+TotalNumRx              0.0133
+IndexType               0.0115
+Depression_Ever         0.0109
+Obesity_Ever            0.0096
+BirthSex                0.0094
+NumRx_Morphine          0.0084
+Anxiety_Ever            0.0084
+TotalDaysSupply_Min     0.0077
+MilitarySexualTrauma    0.0076
+MME_Min                 0.0073
+HeartFailure_Ever       0.0069
+Arthritis_Ever          0.0068
+Age                     0.0066
+COPD_Ever               0.0061
+Race                    0.0059
+NumRx_Hydrocodone       0.0059
+NumVisits               0.0055
+dtype: float32
+
+----------------- Fold 2/9 -----------------
+
+Data shapes: train = (143984, 56) | validation = (30854, 56) | test = (30854, 56)
+
+Evaluation without threshold testing: 
+[Test] | Acc = 0.9094 | Bal acc = 0.6498 | Prec = 0.6451 | Recall = 0.3205 | F1 = 0.4282 | F-Beta = 0.3563 | AUC ROC = 0.8738 | AUC PR = 0.5275
+
+Best threshold on validation: 0.10 (F-Beta = 0.6167)
+[Test (threshold tuned via F-Beta)] | Acc = 0.8035 | Bal acc = 0.7936 | Prec = 0.3230 | Recall = 0.7811 | F1 = 0.4570 | F-Beta = 0.6085 | AUC ROC = 0.8738 | AUC PR = 0.5275
+
+Feature Importances:
+CocaineUse_Ever         0.2164
+StimulantUse_Ever       0.1100
+MME_Max                 0.0986
+AlcoholUse_Ever         0.0849
+HepC_Ever               0.0654
+CannabisUse_Ever        0.0491
+TobaccoUse_Ever         0.0320
+MME_Mean                0.0228
+NumRx_Methadone         0.0196
+PainNEC_Ever            0.0188
+BipolarDisorder_Ever    0.0180
+NumRx_Oxycodone         0.0139
+TotalNumRx              0.0138
+MaritalStatus           0.0136
+IndexType               0.0136
+Depression_Ever         0.0105
+Obesity_Ever            0.0099
+BirthSex                0.0092
+NumRx_Morphine          0.0079
+MME_Min                 0.0079
+MilitarySexualTrauma    0.0077
+TotalDaysSupply_Min     0.0073
+Age                     0.0068
+Arthritis_Ever          0.0067
+Anxiety_Ever            0.0063
+HeartFailure_Ever       0.0062
+Race                    0.0061
+COPD_Ever               0.0057
+NumRx_Hydrocodone       0.0057
+NumVisits               0.0053
+dtype: float32
+
+----------------- Fold 3/9 -----------------
+
+Data shapes: train = (143984, 56) | validation = (30854, 56) | test = (30854, 56)
+
+Evaluation without threshold testing: 
+[Test] | Acc = 0.9121 | Bal acc = 0.6530 | Prec = 0.6780 | Recall = 0.3242 | F1 = 0.4386 | F-Beta = 0.3619 | AUC ROC = 0.8778 | AUC PR = 0.5445
+
+Best threshold on validation: 0.10 (F-Beta = 0.6161)
+[Test (threshold tuned via F-Beta)] | Acc = 0.8106 | Bal acc = 0.7991 | Prec = 0.3327 | Recall = 0.7845 | F1 = 0.4672 | F-Beta = 0.6169 | AUC ROC = 0.8778 | AUC PR = 0.5445
+
+Feature Importances:
+CocaineUse_Ever         0.1895
+StimulantUse_Ever       0.1299
+MME_Max                 0.0904
+AlcoholUse_Ever         0.0794
+CannabisUse_Ever        0.0676
+HepC_Ever               0.0635
+TobaccoUse_Ever         0.0309
+MME_Mean                0.0232
+NumRx_Methadone         0.0203
+BipolarDisorder_Ever    0.0186
+PainNEC_Ever            0.0172
+MaritalStatus           0.0146
+TotalNumRx              0.0146
+NumRx_Oxycodone         0.0139
+IndexType               0.0121
+BirthSex                0.0099
+Depression_Ever         0.0097
+Obesity_Ever            0.0096
+NumRx_Morphine          0.0092
+MilitarySexualTrauma    0.0081
+TotalDaysSupply_Min     0.0071
+Anxiety_Ever            0.0067
+COPD_Ever               0.0066
+Age                     0.0065
+HeartFailure_Ever       0.0064
+MME_Min                 0.0063
+Race                    0.0062
+Arthritis_Ever          0.0060
+NumRx_Hydrocodone       0.0054
+Schizophrenia_Ever      0.0054
+dtype: float32
+
+----------------- Fold 4/9 -----------------
+
+Data shapes: train = (143984, 56) | validation = (30854, 56) | test = (30854, 56)
+
+Evaluation without threshold testing: 
+[Test] | Acc = 0.9097 | Bal acc = 0.6447 | Prec = 0.6567 | Recall = 0.3085 | F1 = 0.4198 | F-Beta = 0.3451 | AUC ROC = 0.8726 | AUC PR = 0.5336
+
+Best threshold on validation: 0.11 (F-Beta = 0.6145)
+[Test (threshold tuned via F-Beta)] | Acc = 0.8140 | Bal acc = 0.7973 | Prec = 0.3361 | Recall = 0.7762 | F1 = 0.4691 | F-Beta = 0.6151 | AUC ROC = 0.8726 | AUC PR = 0.5336
+
+Feature Importances:
+CocaineUse_Ever         0.2170
+StimulantUse_Ever       0.1055
+AlcoholUse_Ever         0.0888
+MME_Max                 0.0801
+HepC_Ever               0.0637
+CannabisUse_Ever        0.0589
+TobaccoUse_Ever         0.0365
+MME_Mean                0.0226
+PainNEC_Ever            0.0196
+NumRx_Methadone         0.0187
+BipolarDisorder_Ever    0.0177
+TotalNumRx              0.0143
+NumRx_Oxycodone         0.0141
+MaritalStatus           0.0141
+IndexType               0.0119
+Obesity_Ever            0.0108
+Depression_Ever         0.0104
+BirthSex                0.0096
+NumRx_Morphine          0.0084
+MilitarySexualTrauma    0.0078
+Arthritis_Ever          0.0077
+TotalDaysSupply_Min     0.0076
+MME_Min                 0.0073
+HeartFailure_Ever       0.0073
+Age                     0.0071
+Schizophrenia_Ever      0.0070
+Anxiety_Ever            0.0066
+Race                    0.0061
+NumRx_Hydromorphone     0.0059
+NumRx_Hydrocodone       0.0057
+dtype: float32
+
+----------------- Fold 5/9 -----------------
+
+Data shapes: train = (143984, 56) | validation = (30854, 56) | test = (30854, 56)
+
+Evaluation without threshold testing: 
+[Test] | Acc = 0.9104 | Bal acc = 0.6503 | Prec = 0.6587 | Recall = 0.3202 | F1 = 0.4309 | F-Beta = 0.3569 | AUC ROC = 0.8761 | AUC PR = 0.5392
+
+Best threshold on validation: 0.12 (F-Beta = 0.6138)
+[Test (threshold tuned via F-Beta)] | Acc = 0.8312 | Bal acc = 0.7922 | Prec = 0.3572 | Recall = 0.7426 | F1 = 0.4824 | F-Beta = 0.6108 | AUC ROC = 0.8761 | AUC PR = 0.5392
+
+Feature Importances:
+CocaineUse_Ever         0.1997
+StimulantUse_Ever       0.1349
+AlcoholUse_Ever         0.0836
+MME_Max                 0.0818
+HepC_Ever               0.0703
+CannabisUse_Ever        0.0547
+TobaccoUse_Ever         0.0366
+MME_Mean                0.0216
+PainNEC_Ever            0.0179
+BipolarDisorder_Ever    0.0172
+TotalNumRx              0.0146
+NumRx_Methadone         0.0143
+MaritalStatus           0.0128
+IndexType               0.0120
+NumRx_Oxycodone         0.0118
+Depression_Ever         0.0101
+BirthSex                0.0098
+Obesity_Ever            0.0094
+MilitarySexualTrauma    0.0087
+Arthritis_Ever          0.0078
+TotalDaysSupply_Min     0.0075
+MME_Min                 0.0073
+NumRx_Morphine          0.0073
+Anxiety_Ever            0.0072
+Age                     0.0067
+COPD_Ever               0.0065
+HeartFailure_Ever       0.0064
+Race                    0.0062
+PTSD_Ever               0.0058
+Schizophrenia_Ever      0.0057
+dtype: float32
+
+----------------- Fold 6/9 -----------------
+
+Data shapes: train = (143984, 56) | validation = (30854, 56) | test = (30854, 56)
+
+Evaluation without threshold testing: 
+[Test] | Acc = 0.9102 | Bal acc = 0.6443 | Prec = 0.6638 | Recall = 0.3070 | F1 = 0.4198 | F-Beta = 0.3440 | AUC ROC = 0.8746 | AUC PR = 0.5311
+
+Best threshold on validation: 0.10 (F-Beta = 0.6166)
+[Test (threshold tuned via F-Beta)] | Acc = 0.8063 | Bal acc = 0.7979 | Prec = 0.3276 | Recall = 0.7873 | F1 = 0.4626 | F-Beta = 0.6147 | AUC ROC = 0.8746 | AUC PR = 0.5311
+
+Feature Importances:
+CocaineUse_Ever         0.2342
+StimulantUse_Ever       0.1211
+MME_Max                 0.0835
+AlcoholUse_Ever         0.0801
+HepC_Ever               0.0650
+CannabisUse_Ever        0.0586
+TobaccoUse_Ever         0.0302
+MME_Mean                0.0217
+BipolarDisorder_Ever    0.0183
+PainNEC_Ever            0.0165
+NumRx_Methadone         0.0157
+MaritalStatus           0.0130
+TotalNumRx              0.0130
+NumRx_Oxycodone         0.0129
+IndexType               0.0128
+Obesity_Ever            0.0090
+Depression_Ever         0.0088
+BirthSex                0.0088
+MilitarySexualTrauma    0.0079
+NumRx_Morphine          0.0079
+MME_Min                 0.0078
+TotalDaysSupply_Min     0.0071
+Arthritis_Ever          0.0069
+Anxiety_Ever            0.0066
+Age                     0.0064
+HeartFailure_Ever       0.0064
+NumRx_Hydrocodone       0.0058
+NumRx_Meperidine        0.0058
+Race                    0.0057
+COPD_Ever               0.0055
+dtype: float32
+
+----------------- Fold 7/9 -----------------
+
+Data shapes: train = (143984, 56) | validation = (30854, 56) | test = (30854, 56)
+
+Evaluation without threshold testing: 
+[Test] | Acc = 0.9114 | Bal acc = 0.6473 | Prec = 0.6764 | Recall = 0.3122 | F1 = 0.4272 | F-Beta = 0.3499 | AUC ROC = 0.8771 | AUC PR = 0.5452
+
+Best threshold on validation: 0.10 (F-Beta = 0.6133)
+[Test (threshold tuned via F-Beta)] | Acc = 0.8129 | Bal acc = 0.7965 | Prec = 0.3346 | Recall = 0.7756 | F1 = 0.4675 | F-Beta = 0.6138 | AUC ROC = 0.8771 | AUC PR = 0.5452
+
+Feature Importances:
+CocaineUse_Ever         0.2232
+StimulantUse_Ever       0.1219
+AlcoholUse_Ever         0.0847
+MME_Max                 0.0845
+HepC_Ever               0.0623
+CannabisUse_Ever        0.0580
+TobaccoUse_Ever         0.0320
+MME_Mean                0.0220
+PainNEC_Ever            0.0196
+BipolarDisorder_Ever    0.0169
+TotalNumRx              0.0145
+NumRx_Methadone         0.0145
+MaritalStatus           0.0133
+IndexType               0.0117
+NumRx_Oxycodone         0.0117
+Obesity_Ever            0.0097
+Depression_Ever         0.0095
+BirthSex                0.0095
+NumRx_Morphine          0.0091
+MilitarySexualTrauma    0.0077
+TotalDaysSupply_Min     0.0073
+HeartFailure_Ever       0.0072
+Anxiety_Ever            0.0071
+MME_Min                 0.0070
+Age                     0.0066
+COPD_Ever               0.0062
+Arthritis_Ever          0.0060
+Race                    0.0059
+Schizophrenia_Ever      0.0058
+NumRx_Hydrocodone       0.0057
+dtype: float32
+
+----------------- Fold 8/9 -----------------
+
+Data shapes: train = (143984, 56) | validation = (30854, 56) | test = (30854, 56)
+
+Evaluation without threshold testing: 
+[Test] | Acc = 0.9092 | Bal acc = 0.6443 | Prec = 0.6497 | Recall = 0.3082 | F1 = 0.4181 | F-Beta = 0.3444 | AUC ROC = 0.8726 | AUC PR = 0.5200
+
+Best threshold on validation: 0.11 (F-Beta = 0.6145)
+[Test (threshold tuned via F-Beta)] | Acc = 0.8153 | Bal acc = 0.7923 | Prec = 0.3361 | Recall = 0.7631 | F1 = 0.4667 | F-Beta = 0.6085 | AUC ROC = 0.8726 | AUC PR = 0.5200
+
+Feature Importances:
+CocaineUse_Ever         0.2096
+StimulantUse_Ever       0.1395
+MME_Max                 0.0852
+AlcoholUse_Ever         0.0807
+HepC_Ever               0.0591
+CannabisUse_Ever        0.0559
+TobaccoUse_Ever         0.0285
+MME_Mean                0.0239
+PainNEC_Ever            0.0197
+BipolarDisorder_Ever    0.0169
+NumRx_Methadone         0.0156
+TotalNumRx              0.0147
+NumRx_Oxycodone         0.0131
+MaritalStatus           0.0124
+IndexType               0.0117
+Depression_Ever         0.0107
+Obesity_Ever            0.0092
+NumRx_Morphine          0.0089
+BirthSex                0.0089
+MilitarySexualTrauma    0.0077
+Anxiety_Ever            0.0077
+TotalDaysSupply_Min     0.0074
+Arthritis_Ever          0.0074
+MME_Min                 0.0072
+Age                     0.0067
+HeartFailure_Ever       0.0064
+Schizophrenia_Ever      0.0064
+NumRx_Hydrocodone       0.0063
+Race                    0.0058
+HIV_Ever                0.0058
+dtype: float32
+
+----------------- Fold 9/9 -----------------
+
+Data shapes: train = (143984, 56) | validation = (30854, 56) | test = (30854, 56)
+
+Evaluation without threshold testing: 
+[Test] | Acc = 0.9100 | Bal acc = 0.6465 | Prec = 0.6585 | Recall = 0.3122 | F1 = 0.4236 | F-Beta = 0.3489 | AUC ROC = 0.8721 | AUC PR = 0.5262
+
+Best threshold on validation: 0.12 (F-Beta = 0.6174)
+[Test (threshold tuned via F-Beta)] | Acc = 0.8298 | Bal acc = 0.7876 | Prec = 0.3537 | Recall = 0.7340 | F1 = 0.4774 | F-Beta = 0.6041 | AUC ROC = 0.8721 | AUC PR = 0.5262
+
+Feature Importances:
+CocaineUse_Ever         0.2149
+StimulantUse_Ever       0.1295
+AlcoholUse_Ever         0.0904
+MME_Max                 0.0827
+HepC_Ever               0.0633
+CannabisUse_Ever        0.0531
+TobaccoUse_Ever         0.0317
+MME_Mean                0.0225
+NumRx_Methadone         0.0181
+BipolarDisorder_Ever    0.0159
+PainNEC_Ever            0.0158
+TotalNumRx              0.0143
+NumRx_Oxycodone         0.0138
+MaritalStatus           0.0125
+IndexType               0.0122
+Obesity_Ever            0.0101
+Depression_Ever         0.0097
+BirthSex                0.0097
+MilitarySexualTrauma    0.0087
+NumRx_Morphine          0.0085
+TotalDaysSupply_Min     0.0078
+Anxiety_Ever            0.0074
+Arthritis_Ever          0.0072
+Age                     0.0067
+Schizophrenia_Ever      0.0066
+MME_Min                 0.0065
+Race                    0.0062
+NumRx_Hydrocodone       0.0060
+COPD_Ever               0.0056
+HeartFailure_Ever       0.0054
+dtype: float32
+
+----------------- Average performance across all 9 folds -----------------
+Fold                 5.000000
+Accuracy             0.815464
+Balanced accuracy    0.794310
+Precision            0.337484
+Recall               0.767473
+F1                   0.468533
+F-Beta               0.611225
+AUC_ROC              0.874156
+AUC_PR               0.532804
+dtype: float64
+
+---------- Average feature importance across all 9 folds ----------
+CocaineUse_Ever         0.2097
+StimulantUse_Ever       0.1236
+AlcoholUse_Ever         0.0866
+MME_Max                 0.0857
+HepC_Ever               0.0642
+CannabisUse_Ever        0.0579
+TobaccoUse_Ever         0.0322
+MME_Mean                0.0226
+PainNEC_Ever            0.0181
+BipolarDisorder_Ever    0.0174
+NumRx_Methadone         0.0170
+TotalNumRx              0.0141
+MaritalStatus           0.0134
+NumRx_Oxycodone         0.0132
+IndexType               0.0122
+Depression_Ever         0.0100
+Obesity_Ever            0.0097
+BirthSex                0.0094
+NumRx_Morphine          0.0084
+MilitarySexualTrauma    0.0080
+TotalDaysSupply_Min     0.0074
+MME_Min                 0.0072
+Anxiety_Ever            0.0071
+Arthritis_Ever          0.0069
+Age                     0.0067
+HeartFailure_Ever       0.0065
+Race                    0.0060
+COPD_Ever               0.0059
+Schizophrenia_Ever      0.0058
+NumRx_Hydrocodone       0.0058
+Name: mean_importance, dtype: float64
+Job finished on Sat Nov  7 04:07:51 AM EST 2026
